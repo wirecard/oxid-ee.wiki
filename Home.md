@@ -1,0 +1,44 @@
+# **Wirecard OXID Module**
+
+## Quick Start
+
+1. [Install the Wirecard OXID module](Installation) in your shop system.
+2. [Configure](Configuration) your payment methods. Each payment method requires separate configuration.
+
+---
+
+What are Wirecard Shop Extensions? Learn more on our [General Information](Wirecard-Shop-Extensions-General-Information) page.  
+All Wirecard Shop Extensions are free of charge; please be sure to agree with the [Wirecard Terms of Use](Terms-of-Use) and [Legal Notice](Legal-Notice).
+
+<!--Start Exclusion-->
+
+[![Youtube link](img/youtubelink_button_1.png)](http://www.youtube.com/watch?v=jO_86Hj0I60 'Shop Extensions Teaser')
+
+<!--Stop Exclusion-->
+
+## Free Trial
+
+Test the Wirecard OXID module now - _no costs, no charges, no contract, no commitment._  
+The module is pre-configured with test data, so just install it and get started.  
+If you need any help, contact [Wirecard Support](Contact-Information) for free.
+
+## Supported Payment Methods
+
+The Wirecard OXID module supports the following payment methods:
+
+- [Credit Card](Credit-Card)
+- [PayPal](PayPal)
+
+You can test all listed payment methods for free.
+
+_Note: For real-live transactions you may only use those payment methods you have purchased and which have been enabled by Wirecard. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
+
+## Supported Languages
+
+- English
+- German
+
+## Additional Payment Methods
+
+Add more payments methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://document-center.wirecard.com).  
+Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.

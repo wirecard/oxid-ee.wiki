@@ -1,0 +1,39 @@
+## Requirements
+
+Install/activate on your web server:
+
+- Web Server (Apache recommended)
+- PHP 7.1 or 7.2
+- Database (MySQL 5.5 or 5.7 recommended)
+- OXID Community Edition 6.1.0+
+
+Install the following PHP modules:
+
+- curl
+- gd
+- intl
+- mbstrings
+- mcrypt
+- xml
+- zip
+- zlib
+
+## Installing the Module
+
+1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
+
+2. Add the dependency via Composer:  
+   `composer require wirecard/oxid-ee`  
+   Composer has now added the module files to the _vendor_ folder, as well as to _source/modules_. The Wirecard OXID Module is installed, but disabled.
+
+3. Visit the module page in the admin panel of your shop: **Extensions/Modules**
+
+   ![Module admin page](img/Installation_1.png)
+
+4. Activate the module:
+
+   [![Module activation](img/thumbs/Installation_2_700px.png)](img/Installation_2.png)
+
+5. The module is pre-configured with default test data, so you are ready to initiate your first test payment. However, we recommend adapting the configuration to your needs.
+
+6. [Configure](Configuration) the module separately for each payment method.
