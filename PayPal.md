@@ -48,30 +48,8 @@ If this feature is **Enabled**, additional data will be sent for the purpose of 
 
 _Note: The additional information includes the descriptor even if the descriptor option is set to_ **Disabled.**
 
-# Supported Post-Processing Operations
+## Delete Canceled Order
+If this feature is **Enabled,** every time the payment process is canceled before completion of the authorization/purchase, the corresponding order will be automatically deleted from the Oxid order management.
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:
-
-[![Wirecard Transactions](img/thumbs/Transactions_700px.png)](img/Transactions.png)
-
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations.
-
-Depending on your **Payment Action** settings, there are different options for the PayPal post-processing operation workflow:
-
-## Payment Action Authorization
-
-**1. Cancel:** Triggers transaction type **void-authorization.** The payment will be canceled/voided, and the corresponding order in OXID order management will be updated to status **Canceled.**
-
-**2. Capture:** Triggers transaction type **capture-authorization.** The payment will be captured/invoiced, and the corresponding order in OXID order management will be updated to status **Processing.**
-
-**3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
-
-## Payment Action Purchase
-
-**1. Refund:** Triggers transaction type **refund-debit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
-
-You also have the option of partial **Refund/Capture**. Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
-
----
-
-Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard module but only in OXID order management.
+## Delete Failed Order
+If this feature is **Enabled,** every time the payment process fails to complete the authorization/purchase successfully, the corresponding order will be automatically deleted from the Oxid order management.

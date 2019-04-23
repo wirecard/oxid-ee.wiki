@@ -5,6 +5,7 @@
 - [Configuration](Configuration)
   - [Credit Card](Credit-Card)
   - [PayPal](PayPal)
+  - [Sofort.](Sofort.)
 - [Testing](Testing)
 - [Going Live](Going-Live)
 - [Updating](Updating)

@@ -27,3 +27,8 @@ After the installation process has been completed, these test credentials are au
 | Account Name   | Username                   | Password      |
 | -------------- | -------------------------- | ------------- |
 | WD PayPal TEST | paypal.buyer2@wirecard.com | Wirecardbuyer |
+
+### Testing Sofort. Payments
+| Country                    | Bank Name | User ID                     | Password                   | Account Number            | TAN                         |
+| -------------------------- | --------- | --------------------------- | -------------------------- | ------------------------- | --------------------------- |
+| Select any available option| Demo Bank | Any text (min. 4 characters)|Any text (min. 4 characters)|Select any available option| Any text (min. 4 characters)|
