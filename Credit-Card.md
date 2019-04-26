@@ -29,6 +29,14 @@ You can also require 3-D Secure for all payments by entering only your **3-D Sec
 
 In this case, the 3-D Secure limits set are not considered, and all payments are processed with 3-D Secure.
 
+### Non 3-D Secure Only via MAID
+
+You can also require Non 3-D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3-D Secure MAID** and **3-D Secure Secret Key** fields remain empty:
+
+![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
+
+In this case, the 3-D Secure limits set are not considered, and all payments are processed with Non 3-D Secure.
+
 ## Payment Action
 
 Credit Card payment can be performed using two different payment actions:
