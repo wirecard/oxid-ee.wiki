@@ -1,4 +1,6 @@
-![Wirecard](img/wirecard_cee_logo_rgb_200px.png)
+<a href="https://www.wirecard.com" target="_blank">
+<img src="img/WIRECARD_SHORTLOGO_RGB.png" width="40" alt="Wirecard" link="www.wirecard.com" align="right">
+</a>
 
 - [Home](Home)
 - [Installation](Installation)
