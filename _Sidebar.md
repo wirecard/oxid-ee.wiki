@@ -1,5 +1,5 @@
 <a href="https://www.wirecard.com" target="_blank">
-<img src="img/WIRECARD_SHORTLOGO_RGB.png" width="40" alt="Wirecard" link="www.wirecard.com" align="right">
+<img src="img/WIRECARD_LOGO_RGB.png" width="200" alt="Wirecard" link="www.wirecard.com">
 </a>
 
 - [Home](Home)
