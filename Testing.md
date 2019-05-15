@@ -12,11 +12,11 @@ The Wirecard OXID Module is pre-configured with test data for
 
 After the installation process has been completed, these test credentials are automatically available in the corresponding fields on the [payment-method-specific configuration page](Configuration).
 
-[Wirecard Document Center](https://document-center.wirecard.com) provides additional information and test credentials.
+Our [Online Documentation](https://doc.wirecard.com) provides additional information and test credentials.
 
 ## Further Test Credentials
 
-### Testing Credit Card Payments (3-D Secure)
+### Testing Credit Card Payments (3D Secure)
 
 | Brand | Card Number      | Expiry Date | CVC | ACS Password |
 | ----- | ---------------- | ----------- | --- | ------------ |
@@ -29,6 +29,6 @@ After the installation process has been completed, these test credentials are au
 | WD PayPal TEST | paypal.buyer2@wirecard.com | Wirecardbuyer |
 
 ### Testing Sofort. Payments
-| Country                    | Bank Name | User ID                     | Password                   | Account Number            | TAN                         |
-| -------------------------- | --------- | --------------------------- | -------------------------- | ------------------------- | --------------------------- |
-| Select any available option| Demo Bank | Any text (min. 4 characters)|Any text (min. 4 characters)|Select any available option| Any text (min. 4 characters)|
+| Country | Bank Name | User ID | Password | Account Number | TAN |
+| --------| --------- | ------- | -------- | -------------- | --- |
+| Select any available option | Demo Bank | Any text (min. 4 characters) | Any text (min. 4 characters) | Select any available option | Any text (min. 4 characters) |
