@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-1. [Install the Wirecard OXID module](Installation) in your shop system.
+1. [Install the Wirecard OXID Module](Installation) in your shop system.
 2. [Configure](Configuration) your payment methods. Each payment method requires separate configuration.
 
 ---
