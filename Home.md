@@ -18,13 +18,13 @@ All Wirecard Shop Extensions are free of charge; please be sure to agree with th
 
 ## Free Trial
 
-Test the Wirecard OXID module now - _no costs, no charges, no contract, no commitment._  
+Test the Wirecard OXID Module now - _no costs, no charges, no contract, no commitment._  
 The module is pre-configured with test data, so just install it and get started.  
 If you need any help, contact [Wirecard Support](Contact-Information) for free.
 
 ## Supported Payment Methods
 
-The Wirecard OXID module supports the following payment methods:
+The Wirecard OXID Module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
 - [PayPal](PayPal)
@@ -41,5 +41,5 @@ _Note: For real-life transactions you may only use those payment methods you hav
 
 ## Additional Payment Methods
 
-Add more payments methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://document-center.wirecard.com).  
+Add more payments methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://doc.wirecard.com).  
 Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.
