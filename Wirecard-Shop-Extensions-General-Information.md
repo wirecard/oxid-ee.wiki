@@ -2,10 +2,10 @@
 
 There are various shop systems allowing consumers to buy goods or services online. Wirecard offers solutions for the most common online shop systems. Our free-of-charge extensions enable the integration of Wirecard solutions into your online shop in an easy and simple way:
 
-* Install your online shop on your web server.
-* Download the Wirecard Shop Extension.
-* Install it in your shop system.
-* Configure it to your needs.
+- Install your online shop on your web server.
+- Download the Wirecard Shop Extension.
+- Install it in your shop system.
+- Configure it to your needs.
 
 Wirecard Shop Extensions are constantly updated and improved to be compatible with the latest version of the shop systems and to offer you all payment methods available within our Wirecard solutions.
 
