@@ -15,7 +15,7 @@ To access the payment-method-specific configuration page, select **Shop Settings
   Enter the **MAID** as provided in your Wirecard contract. You receive a unique **MAID** for each payment method.
 - **Secret Key:**  
   Enter the **Secret Key** as provided in your Wirecard contract. You receive a unique **Secret Key** for each payment method.
-- **Credentials (HTTP User, HTTP Password)** for Wirecard server connection (Wirecard Payment Processing Gateway):
+- **Credentials (Username, Password)** for Wirecard server connection (Wirecard Payment Gateway):
   - For [going live](Going-Live), you will receive credentials after having concluded a Wirecard contract.
   - Click [here](Testing) for test credentials.
 
