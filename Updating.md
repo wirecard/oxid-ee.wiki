@@ -16,7 +16,7 @@ This module follows the standard OXID rules. Before updating, we recommend creat
 
    ![Module admin page](img/Updating_1.png)
 
-5. Deactivate the Wirecard OXID Module and activate it again:
+5. **Deactivate** the Wirecard OXID Module and **activate** it again:
 
    [![Module admin page](img/thumbs/Updating_2_700px.png)](img/Updating_2.png)
 
