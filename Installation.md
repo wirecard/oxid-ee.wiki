@@ -22,15 +22,14 @@ Install the following PHP modules:
 
 1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
 
-2. Add the dependency via Composer:  
-   `composer require wirecard/oxid-ee`  
-   Composer has now added the module files to the _vendor_ folder, as well as to _source/modules_. The Wirecard OXID Module is installed, but disabled.
+2. Add the dependency via Composer: `composer require wirecard/oxid-ee`  
+   Composer has now added the module files to the _vendor_ folder as well as to _source/modules._ The Wirecard OXID Module is now installed, but disabled.
 
-3. Visit the module page in the admin panel of your shop: **Extensions/Modules**
+3. In the admin panel of your shop, select **Extensions/Modules:**
 
    ![Module admin page](img/Installation_1.png)
 
-4. Activate the module:
+4. **Activate** the module:
 
    [![Module activation](img/thumbs/Installation_2_700px.png)](img/Installation_2.png)
 
