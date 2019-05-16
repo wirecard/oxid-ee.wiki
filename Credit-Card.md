@@ -7,13 +7,13 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 
    ![Credit Card Configuration](img/Credit_Card_option.png)
 
-3. Click **Wirecard Credit Card** to view the Credit Card configuration page:
+3. Click **Wirecard Credit Card** to open the Credit Card configuration page:
 
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
-## Non 3-D Secure and 3-D Secure Limits
+## Non 3D Secure and 3D Secure Limits
 
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3-D Secure and 3-D Secure limits.
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by module settings.
 
@@ -21,21 +21,64 @@ The following six examples assist you in setting the limits according to the ord
 
 [![3D Limits](img/thumbs/Credit_Card_3D_Secure_700px.png)](img/Credit_Card_3D_Secure.png)
 
-### 3-D Secure Only via 3-D Secure MAID
+### 3D Secure Only via 3D Secure MAID
 
-You can also require 3-D Secure for all payments by entering only your **3-D Secure MAID** and **3-D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
+You can also require 3D Secure for all payments by entering only your **3D Secure MAID** and **3D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
 
 ![Configuration for 3-D Secure](img/Credit_Card_Configuration_2.png)
 
-In this case, the 3-D Secure limits set are not considered, and all payments are processed with 3-D Secure.
+In this case, the 3D Secure limits set are not considered, and all payments are processed with 3D Secure.
 
-### Non 3-D Secure Only via MAID
+### Non 3D Secure Only via MAID
 
-You can also require Non 3-D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3-D Secure MAID** and **3-D Secure Secret Key** fields remain empty:
+You can also require Non 3D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3D Secure MAID** and **3D Secure Secret Key** fields remain empty:
 
 ![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
 
-In this case, the 3-D Secure limits set are not considered, and all payments are processed with Non 3-D Secure.
+In this case, the 3D Secure limits set are not considered, and all payments are processed with Non 3D Secure.
+
+## Descriptor
+
+The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
+
+- If the descriptor is set to **No,** the issuer/acquirer generates a default entry for each purchase.
+
+- If the descriptor is set to **Yes,** the default descriptor text consists of the first 9 characters of the shop name and the order number. To modify the descriptor, use the method `getDescriptor` in the file `Extend/Model/Payment_Gateway.php`.  
+  - Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.`  
+  - Max. length: 27 characters
+
+  **Data and Structure:**
+
+  - Your merchant name and merchant location are usually displayed on the cardholder's bank statement (static data). These fields, or parts of them, are used for presenting the dynamic data on the cardholder's statement.  
+  Apart from such static data, you can add transaction information to better reference your sales. For example, you can use invoice number, booking ID or transaction ID. This data is typically passed along to you (the merchant). As the field has a fixed length, the longer the merchant name, the smaller the number of digits allocated to dynamic information, e.g.:
+
+      - VISA: Name: 25 digits, location: 13 digits
+      - Mastercard: Name: 22 digits, location: 13 digits
+      - JBC: Name: 25 digits, location: 13 digits
+
+  - Consider all these parameters before setting a dynamic descriptor because any text exceeding the permissible length is cut off and discarded.
+
+  - Be aware that industry-specific restrictions apply depending on card schemes.
+
+  - _Note: It is up to the issuer to decide which data provided in the dynamic descriptor is printed on the cardholder's statement. Therefore, Wirecard cannot guarantee that the dynamic descriptor data is fully printed on the cardholder's statement._
+
+  - Wirecard Bank (WDB) receives the transaction data from the Wirecard processing platform, looks up the merchant address, consolidates static address details and dynamic sales data (including merchant name and merchant location) and routes the information and the settlement request to the issuer. The amount of information that will later appear on the consumer's card statement may vary from issuer to issuer.
+
+Enable this feature to send the descriptor with each request/response.
+
+## Send Additional Information
+
+If this feature is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
+
+_Note: The additional information includes the descriptor even if the **Descriptor** is set to_ **No.**
+
+## Delete Canceled Order
+
+If this feature is set to **Yes,** every time the payment process is canceled before completion of the authorization/purchase, the corresponding order will be automatically deleted from the OXID order management.
+
+## Delete Failed Order
+
+If this feature is set to **Yes,** every time the payment process fails to complete the authorization/purchase successfully, the corresponding order will be automatically deleted from the OXID order management.
 
 ## Payment Action
 
@@ -50,45 +93,3 @@ Credit Card payment can be performed using two different payment actions:
 
 - This payment action triggers the transaction type **purchase** for payment method Credit Card.
 - The order created in OXID order management will be labeled as **Processing.**
-
-## Descriptor
-
-The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
-
-- If the descriptor is **Disabled,** the issuer/acquirer generates a default entry for each purchase.
-
-- If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.  
-  To modify the descriptor, use the method `getDescriptor` in the file `Extend/Model/Payment_Gateway.php`.  
-  _Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.`_  
-  _Max. length: 27 characters._
-
-  **Data and Structure:**
-
-  - Your merchant name and merchant location are usually displayed on the cardholder's bank statement (static data). These fields, or parts of them, are used for presenting the dynamic data on the cardholder's statement.  
-    Apart from such static data, you can add transaction information to better reference your sales. For example, you can use invoice number, booking ID or transaction ID. This data is typically passed along to you (the merchant). As the field has a fixed length, the longer the merchant name, the smaller the number of digits allocated to dynamic information, e.g.:
-
-        * VISA: Name: 25 digits, location: 13 digits
-        * Mastercard: Name: 22 digits, location: 13 digits
-        * JBC: Name: 25 digits, location: 13 digits
-
-  - Consider all these parameters before setting a dynamic descriptor because any text exceeding the permissible length is cut off and discarded.
-
-  - Be aware that industry-specific restrictions apply depending on card schemes.
-
-  - _Note: It is up to the issuer to decide which data provided in the dynamic descriptor is printed on the cardholder's statement. Therefore, Wirecard cannot guarantee that the dynamic descriptor data is fully printed on the cardholder's statement._
-
-  - Wirecard Bank (WDB) receives the transaction data from the Wirecard processing platform, looks up the merchant address, consolidates static address details and dynamic sales data (including merchant name and merchant location) and routes the information and the settlement request to the issuer. The amount of information that will later appear on the customer’s card statement may vary from issuer to issuer.
-
-Enable this feature to send the descriptor with each request/response.
-
-## Send Additional Information
-
-If this feature is **Enabled,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket and descriptor.
-
-_Note: The additional information includes the descriptor even if the descriptor option is set to_ **Disabled.**
-
-## Delete Canceled Order
-If this feature is **Enabled,** every time the payment process is canceled before completion of the authorization/purchase, the corresponding order will be automatically deleted from the Oxid order management.
-
-## Delete Failed Order
-If this feature is **Enabled,** every time the payment process fails to complete the authorization/purchase successfully, the corresponding order will be automatically deleted from the Oxid order management.

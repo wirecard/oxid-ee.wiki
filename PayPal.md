@@ -11,20 +11,6 @@ PayPal is a global e-commerce business, processing internet payments and money t
 
    [![PayPal Configuration](img/thumbs/PayPal_Configuration_700px.png)](img/PayPal_Configuration.png)
 
-## Payment Action
-
-PayPal payment can be performed with two different payment actions:
-
-**1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
-
-- This payment action triggers the transaction type **authorization** for payment method PayPal.
-- The order created in OXID order management will be labeled as **Authorized.**
-
-**2. Purchase:** Payments for orders are captured/invoiced automatically .
-
-- This payment action triggers the transaction type **purchase** for payment method PayPal.
-- The order created in OXID order management will be labeled as **Processing.**
-
 ## Shopping Basket
 
 As a service for the consumers, PayPal supports the display of the shopping basket's content during checkout. To enable this feature, set the **Shopping Basket** to **Yes.**
@@ -54,3 +40,17 @@ If this feature is set to **Yes,** every time the payment process is canceled be
 ## Delete Failed Order
 
 If this feature is set to **Yes,** every time the payment process fails to complete the authorization/purchase successfully, the corresponding order will be automatically deleted from the OXID order management.
+
+## Payment Action
+
+PayPal payment can be performed with two different payment actions:
+
+**1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
+
+- This payment action triggers the transaction type **authorization** for payment method PayPal.
+- The order created in OXID order management will be labeled as **Authorized.**
+
+**2. Purchase:** Payments for orders are captured/invoiced automatically .
+
+- This payment action triggers the transaction type **purchase** for payment method PayPal.
+- The order created in OXID order management will be labeled as **Processing.**

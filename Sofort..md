@@ -11,12 +11,6 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
     [![Sofort. Configuration](img/thumbs/Sofort_Configuration_700px.png)](img/Sofort_Configuration.png)
 
-## Payment Action
-
-Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.  
-
-Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
-
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
@@ -40,3 +34,9 @@ If this feature is set to **Yes,** every time the payment process is canceled be
 ## Delete Failed Order
 
 If this feature is set to **Yes,** every time the payment process fails to complete the purchase successfully, the corresponding order will be automatically deleted from the OXID order management.
+
+## Payment Action
+
+Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.  
+
+Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
