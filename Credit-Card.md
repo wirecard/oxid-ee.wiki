@@ -58,9 +58,9 @@ The descriptor is the text representing an order on the consumer's bank statemen
 - If the descriptor is **Disabled,** the issuer/acquirer generates a default entry for each purchase.
 
 - If the descriptor is **Enabled,** the default descriptor text consists of the first 9 characters of the shop name and the order number.  
-  To modify the descriptor, use the method `getDescriptor` in the file `Extend/Model/Payment_Gateway.php`.  
-  _Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.`_  
-  _Max. length: 27 characters._
+  To modify the descriptor, use the method `_addDescriptor` in the file `Extend/Model/PaymentGateway.php`.  
+   _Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.`_  
+   _Max. length: 27 characters._
 
   **Data and Structure:**
 
@@ -88,7 +88,37 @@ If this feature is **Enabled,** additional data will be sent for the purpose of 
 _Note: The additional information includes the descriptor even if the descriptor option is set to_ **Disabled.**
 
 ## Delete Canceled Order
+
 If this feature is **Enabled,** every time the payment process is canceled before completion of the authorization/purchase, the corresponding order will be automatically deleted from the Oxid order management.
 
 ## Delete Failed Order
+
 If this feature is **Enabled,** every time the payment process fails to complete the authorization/purchase successfully, the corresponding order will be automatically deleted from the Oxid order management.
+
+# Supported Post-Processing Operations
+
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:
+[![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
+
+Click a **Transaction ID** to open the **Transaction Details** view. It shows all available post-processing operations, e.g.:
+![Wirecard Payment Gateway Transactiondetails](img/Credit_Card_Post_Processing_options.png)
+
+Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:
+
+## Payment Action **Authorization**
+
+**1. Cancel:** Triggers transaction type **void-authorization.** The payment will be canceled/voided and the corresponding order in Oxid order management will be updated to status **Canceled.**
+
+**2. Capture:** Triggers transaction type **capture-authorization.** The payment will be captured/invoiced and the corresponding order in Oxid order management will be updated to status **Processing.**
+
+**3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded and the corresponding order in Oxid order management will be updated to status **Refunded.**
+
+## Payment Action **Purchase**
+
+**1. Refund:** Triggers transaction type **refund-purchase.** The payment/invoice will be refunded and the corresponding order in Oxid order management will be updated to status **Refunded.**
+
+You also have the option of partial **Refund/Capture.** Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
+
+---
+
+Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard extension but only in Oxid order management.

@@ -7,6 +7,8 @@
 - [Configuration](Configuration)
   - [Credit Card](Credit-Card)
   - [PayPal](PayPal)
+  - [SEPA Credit Transfer](SEPA-Credit-Transfer)
+  - [SEPA Direct Debit](SEPA-Direct-Debit)
   - [Sofort.](Sofort.)
 - [Testing](Testing)
 - [Going Live](Going-Live)

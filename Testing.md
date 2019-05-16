@@ -17,16 +17,19 @@ After the installation process has been completed, these test credentials are au
 ## Further Test Credentials
 
 ### Testing Credit Card Payments (3-D Secure)
-
 | Brand | Card Number      | Expiry Date | CVC | ACS Password |
 | ----- | ---------------- | ----------- | --- | ------------ |
 | Visa  | 4012000300001003 | 01/2023     | 003 | wirecard     |
 
 ### Testing PayPal Payments
-
 | Account Name   | Username                   | Password      |
 | -------------- | -------------------------- | ------------- |
 | WD PayPal TEST | paypal.buyer2@wirecard.com | Wirecardbuyer |
+
+### Testing SEPA Direct Debit Payments
+| Name     | IBAN               |
+| -------- | ------------------ |
+| Jane Doe | DE98ZZZ09999999999 |
 
 ### Testing Sofort. Payments
 | Country                    | Bank Name | User ID                     | Password                   | Account Number            | TAN                         |

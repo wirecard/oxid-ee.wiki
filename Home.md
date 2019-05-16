@@ -12,7 +12,7 @@ All Wirecard Shop Extensions are free of charge; please be sure to agree with th
 
 <!--Start Exclusion-->
 
-[![Youtube link](img/youtubelink_button_1.png)](http://www.youtube.com/watch?v=jO_86Hj0I60 'Shop Extensions Teaser')
+[![Youtube link](img/youtubelink_button_1.png)](http://www.youtube.com/watch?v=jO_86Hj0I60 "Shop Extensions Teaser")
 
 <!--Stop Exclusion-->
 
@@ -28,6 +28,8 @@ The Wirecard OXID module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
 - [PayPal](PayPal)
+- [SEPA Credit Transfer](SEPA-Credit-Transfer)
+- [SEPA Direct Debit](SEPA-Direct-Debit)
 - [Sofort.](Sofort.)
 
 You can test all listed payment methods for free.
