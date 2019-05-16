@@ -64,7 +64,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 
   - Wirecard Bank (WDB) receives the transaction data from the Wirecard processing platform, looks up the merchant address, consolidates static address details and dynamic sales data (including merchant name and merchant location) and routes the information and the settlement request to the issuer. The amount of information that will later appear on the consumer's card statement may vary from issuer to issuer.
 
-Enable this feature to send the descriptor with each request/response.
+Set this feature to **Yes** to send the descriptor with each request/response.
 
 ## Send Additional Information
 

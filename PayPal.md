@@ -25,7 +25,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
   - Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.` 
   - Max. length: 27 characters
 
-Enable this feature to send the descriptor with each request/response.
+Set this feature to **Yes** to send the descriptor with each request/response.
 
 ## Send Additional Information
 
