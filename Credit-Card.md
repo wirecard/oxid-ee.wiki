@@ -24,7 +24,7 @@ You can also require 3D Secure for all payments by entering only your **3D Secur
 
 ![Configuration for 3-D Secure](img/Credit_Card_Configuration_2.png)
 
-In this case, limits set are not considered, and all payments are processed with 3D Secure.
+In this case, the set limits are not considered, and all payments are processed with 3D Secure.
 
 ### Non 3D Secure Only via MAID
 
@@ -32,7 +32,7 @@ You can also require Non 3D Secure for all payments by entering only your **MAID
 
 ![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
 
-In this case, limits set are not considered, and all payments are processed with Non 3D Secure.
+In this case, the set limits are not considered, and all payments are processed with Non 3D Secure.
 
 ## Descriptor
 

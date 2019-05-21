@@ -28,6 +28,12 @@ Our [Online Documentation](https://doc.wirecard.com) provides additional informa
 | -------------- | -------------------------- | ------------- |
 | WD PayPal TEST | paypal.buyer2@wirecard.com | Wirecardbuyer |
 
+### Testing SEPA Direct Debit Payments
+| Name     | IBAN               |
+| -------- | ------------------ |
+| Jane Doe | DE98ZZZ09999999999 |
+
+
 ### Testing Sofort. Payments
 | Country | Bank Name | User ID | Password | Account Number | TAN |
 | --------| --------- | ------- | -------- | -------------- | --- |
