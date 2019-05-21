@@ -3,10 +3,10 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 # Credit Card Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Credit Card.**
+2. Scroll down to **Wirecard Credit Card.**</br>
    ![Credit Card Configuration](img/Credit_Card_option.png)
 
-3. Click **Wirecard Credit Card** to open the Credit Card configuration page:
+3. Click **Wirecard Credit Card** to open the Credit Card configuration page:</br>
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
 ## Non 3D Secure and 3D Secure Limits
@@ -90,3 +90,31 @@ Credit Card payment can be performed using two different payment actions:
 
 - This payment action triggers the transaction type **purchase** for payment method Credit Card.
 - The order created in OXID order management will be labeled as **Processing.**
+
+# Supported Post-Processing Operations
+
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+[![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
+
+Click a **Transaction ID** to open the **Transaction Details** view. It shows all available post-processing operations, e.g.:</br>
+![Wirecard Payment Gateway Transactiondetails](img/Credit_Card_Post_Processing_options.png)
+
+Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:
+
+## Payment Action **Authorization**
+
+**1. Cancel:** Triggers transaction type **void-authorization.** The payment will be canceled/voided, and the corresponding order in OXID order management will be updated to status **Canceled.**
+
+**2. Capture:** Triggers transaction type **capture-authorization.** The payment will be captured/invoiced, and the corresponding order in OXID order management will be updated to status **Processing.**
+
+**3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
+
+## Payment Action **Purchase**
+
+**1. Refund:** Triggers transaction type **refund-purchase.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
+
+You also have the option of partial **Refund/Capture.** Partial **Refund/Capture** is possible until the payment has been refunded/captured in full.
+
+---
+
+Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard module but only in OXID order management.

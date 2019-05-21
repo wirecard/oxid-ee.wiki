@@ -3,10 +3,10 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 # Sofort. Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Sofort.**
+2. Scroll down to **Wirecard Sofort.**</br>
    ![List of payments](img/Sofort_option.png)
 
-3. Click **Wirecard Sofort.** to open the Sofort configuration page:
+3. Click **Wirecard Sofort.** to open the Sofort configuration page:</br>
     [![Sofort. Configuration](img/thumbs/Sofort_Configuration_700px.png)](img/Sofort_Configuration.png)
 
 ## Descriptor
@@ -38,3 +38,21 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.  
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
+
+# Supported Post-Processing Operations
+
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+[![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
+
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+![Wirecard Payment Gateway Transactiondetails](img/Sofort_Post_Processing_options.png)
+
+Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
+
+**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
+
+---
+
+Please be aware that stock management is not included in the post-processing operations triggered in the Wirecard module but only in OXID order management.
