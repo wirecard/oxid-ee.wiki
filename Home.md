@@ -28,6 +28,8 @@ The Wirecard OXID Module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
 - [PayPal](PayPal)
+- [SEPA Credit Transfer](SEPA-Credit-Transfer)
+- [SEPA Direct Debit](SEPA-Direct-Debit)
 - [Sofort.](Sofort.)
 
 You can test all listed payment methods for free.
