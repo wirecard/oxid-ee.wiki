@@ -1,7 +1,6 @@
 ## Configuring a Payment Method
 
 To access the payment-method-specific configuration page, select **Shop Settings/Payment Methods** and select the specific Wirecard payment method you want to configure (e.g. Wirecard PayPal):
-
 ![Configuring a Payment Method](img/Configuration.png)
 
 ### Minimum Configuration Options

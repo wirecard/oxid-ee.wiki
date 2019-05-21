@@ -4,11 +4,9 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 1. Select **Shop Settings/Payment Methods.**
 2. Scroll down to **Wirecard Sofort.**
-
    ![List of payments](img/Sofort_option.png)
 
 3. Click **Wirecard Sofort.** to open the Sofort configuration page:
-
     [![Sofort. Configuration](img/thumbs/Sofort_Configuration_700px.png)](img/Sofort_Configuration.png)
 
 ## Descriptor

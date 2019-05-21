@@ -4,11 +4,9 @@ PayPal is a global e-commerce business, processing internet payments and money t
 
 1. Select **Shop Settings/Payment Methods.**
 2. Scroll down to **Wirecard PayPal.**
-
    ![List of payments](img/PayPal_option.png)
 
 3. Click **Wirecard PayPal** to open the PayPal configuration page:
-
    [![PayPal Configuration](img/thumbs/PayPal_Configuration_700px.png)](img/PayPal_Configuration.png)
 
 ## Shopping Basket
@@ -22,7 +20,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 - If the descriptor is set to **No,** PayPal generates a default entry for each purchase.
 
 - If the descriptor is set to **Yes,** the default descriptor text consists of the first 9 characters of the shop name and the order number. To modify the descriptor, use the method `getDescriptor` in the file `Extend/Model/Payment_Gateway.php`.  
-  - Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.` 
+  - Allowed characters: `umlaut`, `0-9`, `a-z`, `A-Z`,` `, `+`, `,`, `-`, `.`
   - Max. length: 27 characters
 
 Set this feature to **Yes** to send the descriptor with each request/response.
@@ -31,7 +29,7 @@ Set this feature to **Yes** to send the descriptor with each request/response.
 
 If this feature is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
-_Note: The additional information includes the descriptor even if the **Descriptor** is set to_ **No.**
+_Note: The additional information includes the descriptor even if the descriptor option is set to_ **No.**
 
 ## Delete Canceled Order
 

@@ -4,11 +4,9 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 
 1. Select **Shop Settings/Payment Methods.**
 2. Scroll down to **Wirecard Credit Card.**
-
    ![Credit Card Configuration](img/Credit_Card_option.png)
 
 3. Click **Wirecard Credit Card** to open the Credit Card configuration page:
-
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
 ## Non 3D Secure and 3D Secure Limits
@@ -18,7 +16,6 @@ Depending on the order value, you might consider reducing payment risks and keep
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by module settings.
 
 The following six examples assist you in setting the limits according to the order value:
-
 [![3D Limits](img/thumbs/Credit_Card_3D_Secure_700px.png)](img/Credit_Card_3D_Secure.png)
 
 ### 3D Secure Only via 3D Secure MAID
@@ -27,7 +24,7 @@ You can also require 3D Secure for all payments by entering only your **3D Secur
 
 ![Configuration for 3-D Secure](img/Credit_Card_Configuration_2.png)
 
-In this case, the 3D Secure limits set are not considered, and all payments are processed with 3D Secure.
+In this case, limits set are not considered, and all payments are processed with 3D Secure.
 
 ### Non 3D Secure Only via MAID
 
@@ -35,7 +32,7 @@ You can also require Non 3D Secure for all payments by entering only your **MAID
 
 ![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
 
-In this case, the 3D Secure limits set are not considered, and all payments are processed with Non 3D Secure.
+In this case, limits set are not considered, and all payments are processed with Non 3D Secure.
 
 ## Descriptor
 
@@ -44,7 +41,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 - If the descriptor is set to **No,** the issuer/acquirer generates a default entry for each purchase.
 
 - If the descriptor is set to **Yes,** the default descriptor text consists of the first 9 characters of the shop name and the order number. To modify the descriptor, use the method `getDescriptor` in the file `Extend/Model/Payment_Gateway.php`.  
-  - Allowed characters: `space`, `umlaut`, `0-9`, `a-z`, `A-Z`, `+`, `,`, `-`, `.`  
+  - Allowed characters: `umlaut`, `0-9`, `a-z`, `A-Z`,` `, `+`, `,`, `-`, `.`  
   - Max. length: 27 characters
 
   **Data and Structure:**
@@ -70,7 +67,7 @@ Set this feature to **Yes** to send the descriptor with each request/response.
 
 If this feature is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
-_Note: The additional information includes the descriptor even if the **Descriptor** is set to_ **No.**
+_Note: The additional information includes the descriptor even if the descriptor option is set to_ **No.**
 
 ## Delete Canceled Order
 
