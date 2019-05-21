@@ -8,7 +8,7 @@ This module follows the standard OXID rules. Before updating, we recommend creat
 
 1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
 
-2. Update the module via Composer.</br>
+2. Update the module via Composer:</br>
 `composer update wirecard/oxid-ee`
 
 3. When prompted to overwrite `wirecard/oxid-ee` files, type `y` to accept and proceed.
