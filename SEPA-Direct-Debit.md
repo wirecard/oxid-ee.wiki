@@ -13,12 +13,24 @@ _On this page SEPA Direct Debit always refers to SEPA Direct Debit Core._
 
    [![PayPal Configuration](img/thumbs/SEPA_Direct_Debit_Configuration_700px.png)](img/SEPA_Direct_Debit_Configuration.png)
 
-## Creditor ID
+## SEPA Mandate
 
 SEPA Direct Debit requires a Creditor ID to create a SEPA Direct Debit Mandate and supports configuration fields for creditor name and creditor city to be displayed in the mandate.
 
 To enter the merchant's data select **Master Settings/Core Settings**
+
 [![Merchant Configuration](img/thumbs/Merchant_Configuration_700px.png)](img/Merchant_Configuration.png)
+
+### Mandate Text
+
+SEPA Direct Debit payments need a SEPA Mandate which has to be confirmed by the consumer. The text in this mandate can be changed by the merchant.
+To change it edit the text in the SEPA Mandate field and save it for each language. The text has to be plain text with optional placehoders for inserting the creditor name.
+
+To use the placeholder insert **%creditorName%** whereever you want into the text.
+
+![SEPA Creditor](img/SEPA_Direct_Debit_Configuration_Mandate.png)
+
+### Creditor ID
 
 In order to be able to offer SEPA Direct Debit as a payment method, you have to apply for a Creditor Identifier. The Creditor ID is a mandatory identifier for anyone who wants to offer SEPA Direct Debit. It allows consumers to be able to manage their mandates with merchants more easily. SEPA Direct Debit supports configuration for the creditor name and the creditor city to be displayed in the mandate.
 
@@ -26,8 +38,9 @@ This strongly depends on the local rules and regulations. Depending on the count
 
 A German merchant needs to apply for a Creditor ID at the Bundesbank Deutschland. To learn more about how to apply for a Creditor ID, please refer to [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
-An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html):
-[![SEPA Creditor](img/thumbs/SEPA_Direct_Debit_Configuration_Mandate_700px.png)](img/SEPA_Direct_Debit_Configuration_Mandate.png)
+An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
+
+![SEPA Creditor](img/SEPA_Direct_Debit_Configuration_Creditor_ID.png)
 
 ## Payment Action
 
