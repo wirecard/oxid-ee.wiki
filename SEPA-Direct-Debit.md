@@ -33,7 +33,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 
 - If the descriptor is set to **No,** the Provider Transaction Reference ID is provided for the bank statement.
 
-- If the descriptor is set to **Yes,** the default descriptor text consists of the first 9 characters of the shop name and the order number. To modify the descriptor, use the method `_addDescriptor` in the file `Extend/Model/PaymentGateway.php`.
+- If the descriptor is set to **Yes,** the default descriptor text consists of the first 9 characters of the shop name and the order number. To modify the descriptor, use the method `addDescriptor` in the file `Extend/Model/PaymentGateway.php`.
   - Max. total descriptor length: 100 characters
 
 Set this feature to **Yes** to send the descriptor with each request/response.
@@ -64,6 +64,7 @@ SEPA Direct Debit payment can be performed with two different payment actions:
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer and thus only reserved. For debit, you have to confirm/capture the amount manually.
 
 - This payment action triggers the transaction type **authorization** for payment method SEPA Direct Debit.
+S
 - **Authorization** is possible through the payment provider services of either Wirecard Bank or Hobex (for Austrian, German and Dutch merchants).
 
 **2. Purchase:** Payments for orders are captured/invoiced automatically.
@@ -86,7 +87,7 @@ Please note that even when a transaction may have been successfully processed by
 
 It should further be noted that a consumer can object to any authorized debit without giving a reason for up to 8 weeks. In this case, a transaction of type **debit-return** will be created.
 
-Depending on your **Payment Action** settings, there are different options for SEPA Direct Debit post-processing operation workflow:
+Depending on your **Payment Action** settings, there are different post-processing operation workflows for SEPA Direct Debit:
 
 ## Payment Action **Authorization**
 

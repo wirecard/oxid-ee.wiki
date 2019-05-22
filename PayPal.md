@@ -61,7 +61,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
 ![Wirecard Payment Gateway Transactiondetails](img/Paypal_Post_Processing_options.png)
 
-Depending on your **Payment Action** settings, there are different options for the PayPal post-processing operation workflow:
+Depending on your **Payment Action** settings, there are different post-processing operation workflows for Paypal_Post_Processing_options:
 
 ## Payment Action **Authorization**
 

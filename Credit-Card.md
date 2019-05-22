@@ -96,7 +96,7 @@ Credit Card payment can be performed using two different payment actions:
 To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the **Transaction Details** view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
 ![Wirecard Payment Gateway Transactiondetails](img/Credit_Card_Post_Processing_options.png)
 
 Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:
