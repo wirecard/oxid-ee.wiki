@@ -22,7 +22,6 @@ We are glad to be of help from Monday to Friday from 9:00 to 17:00 (AET).
 - Reininghausstraße 13a, 8010 Graz, Austria
 - Support team
   - Phone: +43 316 813681-1800
-  - Emergency hotline (24/7): +43 316 813681-1800
   - Email: shop-systems-support@wirecard.com
 - Sales team
   - Phone: +43 316 813681-1400

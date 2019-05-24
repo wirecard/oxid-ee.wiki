@@ -4,21 +4,19 @@ During the update, transaction data and database entries will not be modified.
 
 This module follows the standard OXID rules. Before updating, we recommend creating a full backup of your shop ecosystem as a fallback.
 
-## Updating the module
+## Updating the Module
 
 1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
 
-2. Update the module via Composer:  
-   `composer update wirecard/oxid-ee`
+2. Update the module via Composer:</br>
+`composer update wirecard/oxid-ee`
 
 3. When prompted to overwrite `wirecard/oxid-ee` files, type `y` to accept and proceed.
 
-4. Visit the module page in the admin panel of your shop: **Extensions/Modules**
-
+4. In the admin panel of your shop, select **Extensions/Modules:**  
    ![Module admin page](img/Updating_1.png)
 
-5. Deactivate the module and activate it again.
-
+5. **Deactivate** the Wirecard OXID Module and **activate** it again:
    [![Module admin page](img/thumbs/Updating_2_700px.png)](img/Updating_2.png)
 
-6. [Reactivate](Configuration) the desired payment methods. The configuration for each payment method will be preserved.
+6. [Reactivate](Configuration) the desired payment methods. The configuration for each payment method is preserved.
