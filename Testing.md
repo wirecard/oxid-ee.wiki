@@ -12,7 +12,7 @@ The Wirecard OXID Module is pre-configured with test data for
 
 After the installation process has been completed, these test credentials are automatically available in the corresponding fields on the [payment-method-specific configuration page](Configuration).
 
-Our [Online Documentation](https://doc.wirecard.com) provides additional information and test credentials.
+[Wirecard Online Documentation](https://doc.wirecard.com) provides additional information and test credentials.
 
 ## Further Test Credentials
 
