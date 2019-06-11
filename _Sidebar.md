@@ -6,7 +6,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
   - [Credit Card](Credit-Card)
-  - [eps-Überweisung](eps-Überweisung)
+  - [eps-Überweisung](eps‐Überweisung)
   - [iDEAL](iDEAL)
   - [giropay](giropay)
   - [Guaranteed Invoice (Payolution)](Guaranteed-Invoice-Payolution)
