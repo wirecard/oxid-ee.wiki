@@ -64,7 +64,7 @@ SEPA Direct Debit payment can be performed with two different payment actions:
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer and thus only reserved. For debit, you have to confirm/capture the amount manually.
 
 - This payment action triggers the transaction type **authorization** for payment method SEPA Direct Debit.
-S
+
 - **Authorization** is possible through the payment provider services of either Wirecard Bank or Hobex (for Austrian, German and Dutch merchants).
 
 **2. Purchase:** Payments for orders are captured/invoiced automatically.
