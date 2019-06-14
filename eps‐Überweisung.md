@@ -4,10 +4,10 @@ eps-Überweisung (electronic payment standard) is one of the most popular e-comm
 
 1. Select **Shop Settings/Payment Methods.**
 2. Scroll down to **Wirecard eps-Überweisung.**</br>
-   ![eps-Überweisung Configuration](img/eps_option.png)
+   ![List of payments](img/eps-UEberweisung_option.png)
 
 3. Click **Wirecard eps-Überweisung** to open the eps-Überweisung configuration page:</br>
-   [![eps-Überweisung Configuration](img/thumbs/eps_Configuration_1_700px.png)](img/eps_Configuration_1.png)
+   [![eps-Überweisung Configuration](img/thumbs/eps-UEberweisung_Configuration_700px.png)](img/eps-UEberweisung_Configuration.png)
 
 ## Payment Action
 

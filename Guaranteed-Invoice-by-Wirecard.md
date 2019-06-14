@@ -3,9 +3,11 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 # Guaranteed Invoice by Wirecard Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Guaranteed Invoice by Wirecard.**
+2. Scroll down to **Wirecard Guaranteed Invoice by Wirecard.**</br>
+   ![List of payments](img/Guaranteed-Invoice-by-Wirecard_option.png)
+
 3. Click **Wirecard Guaranteed Invoice by Wirecard** to open the Wirecard Guaranteed Invoice by Wirecard configuration page:</br>
-   [![Wirecard Guaranteed Invoice by Wirecard Configuration](img/thumbs/ratepayinvoice_Configuration_1_700px.png)](img/ratepayinvoice_Configuration_1.png)
+   [![Wirecard Guaranteed Invoice by Wirecard Configuration](img/thumbs/Guaranteed-Invoice-by-Wirecard_Configuration_700px.png)](img/Guaranteed-Invoice-by-Wirecard_Configuration.png)
 
 ## Payment Action
 
@@ -74,7 +76,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
-[![Wirecard Payment Gateway Transactiondetails](img/thumbs/wirecard_payment_gateway_transactiondetails_ratepayinvoice.png)](img/wirecard_payment_gateway_transactiondetails_ratepayinvoice.png)
+![Wirecard Payment Gateway Transactiondetails](img/Guaranteed-Invoice-by-Wirecard_Post_Processing_options.png)
 
 After successful authorization, the following post-processing operations are possible:
 

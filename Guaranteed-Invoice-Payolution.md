@@ -3,9 +3,11 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 # Guaranteed Invoice (Payolution) Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Guaranteed Invoice (Payolution).**
+2. Scroll down to **Wirecard Guaranteed Invoice (Payolution).**</br>
+   ![List of payments](img/Guaranteed-Invoice-Payolution_option.png)
+
 3. Click **Wirecard Guaranteed Invoice (Payolution)** to open the Wirecard Guaranteed Invoice (Payolution) configuration page:</br>
-   [![Wirecard Guaranteed Invoice (Payolution) Configuration](img/thumbs/payolutioninvoice_Configuration_1_700px.png)](img/payolutioninvoice_Configuration_1.png)
+   [![Wirecard Guaranteed Invoice (Payolution) Configuration](img/thumbs/Guaranteed-Invoice-Payolution_Configuration_700px.png)](img/Guaranteed-Invoice-Payolution_Configuration.png)
 
 ## Payment Action
 
@@ -79,7 +81,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:
-[![Wirecard Payment Gateway Transactiondetails](img/thumbs/wirecard_payment_gateway_transactiondetails_payolutioninvoice.png)](img/wirecard_payment_gateway_transactiondetails_payolutioninvoice.png)
+![Wirecard Payment Gateway Transactiondetails](img/Guaranteed-Invoice-Payolution_Post_Processing_options.png)
 
 After successful authorization, the following post-processing operations are possible:
 
