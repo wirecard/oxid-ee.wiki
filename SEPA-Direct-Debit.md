@@ -9,7 +9,7 @@ _On this page SEPA Direct Debit always refers to SEPA Direct Debit Core._
    ![List of payments](img/SEPA_Direct_Debit_option.png)
 
 3. Click **Wirecard SEPA Direct Debit** to open the SEPA Direct Debit configuration page:</br>
-   [![PayPal Configuration](img/thumbs/SEPA_Direct_Debit_Configuration_700px.png)](img/SEPA_Direct_Debit_Configuration.png)
+   [![SEPA Direct Debit Configuration](img/thumbs/SEPA_Direct_Debit_Configuration_700px.png)](img/SEPA_Direct_Debit_Configuration.png)
 
 ## Creditor ID
 
@@ -25,7 +25,10 @@ This strongly depends on the local rules and regulations. Depending on the count
 A German merchant needs to apply for a Creditor ID at the Bundesbank Deutschland. To learn more about how to apply for a Creditor ID, please refer to [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
 An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
+
 <!--[![SEPA Creditor](img/thumbs/SEPA_Direct_Debit_Configuration_Mandate_700px.png)](img/SEPA_Direct_Debit_Configuration_Mandate.png)-->
+
+The SEPA Mandate field is a **Multilanguage Configuration Fields**, for more information see [Configuration](Configuration) page.
 
 ## Descriptor
 
@@ -55,7 +58,6 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 ## BIC Enabled
 
 Set this feature to **Yes** to display an input field for the consumer's BIC during checkout process. In this case, _this is a mandatory input field for your consumer._
-
 
 ## Payment Action
 

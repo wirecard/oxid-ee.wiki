@@ -37,6 +37,7 @@ During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, i
 
 During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.
 Select the allowed currencies according to your Wirecard contract.
+After the selection is saved by clicking **Save**, the input fields for additional currencies are shown and need to be set correctly.
 A separate MAID/secret key and username/password configuration per selected currency is required. The configuration for each currency can be tested by clicking the **Test Credentials** button.
 
 ### Minimum Amount
