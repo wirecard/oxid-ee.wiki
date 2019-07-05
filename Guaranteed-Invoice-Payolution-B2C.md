@@ -1,17 +1,17 @@
 Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guarantees that merchants receive the respective amount (lower fees) from the financial service provider even if the consumer does not pay.
 
-# Guaranteed Invoice (Payolution) Configuration
+# Guaranteed Invoice (Payolution B2C) Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Guaranteed Invoice (Payolution).**</br>
-   ![List of payments](img/Guaranteed-Invoice-Payolution_option.png)
+2. Scroll down to **Wirecard Guaranteed Invoice (Payolution B2C).**</br>
+   ![List of payments](img/payolution_b2c_option.png)
 
-3. Click **Wirecard Guaranteed Invoice (Payolution)** to open the Wirecard Guaranteed Invoice (Payolution) configuration page:</br>
-   [![Wirecard Guaranteed Invoice (Payolution) Configuration](img/thumbs/Guaranteed-Invoice-Payolution_Configuration_700px.png)](img/Guaranteed-Invoice-Payolution_Configuration.png)
+3. Click **Wirecard Guaranteed Invoice (Payolution B2C)** to open the Wirecard Guaranteed Invoice (Payolution B2C) configuration page:</br>
+   [![Wirecard Guaranteed Invoice (Payolution B2C) Configuration](img/thumbs/Guaranteed-Invoice-Payolution-B2C_Configuration_700px.png)](img/Guaranteed-Invoice-Payolution-B2C_Configuration.png)
 
 ## Payment Action
 
-Guaranteed Invoice (Payolution) transactions allow only the payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice (Payolution).
+Guaranteed Invoice (Payolution B2C) transactions allow only the payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice (Payolution B2C).
 
 After authorization by the consumer, the order can be prepared for shipping. The required payment reference for your invoice can be found in the transaction detail view as **Descriptor.**
 
@@ -21,38 +21,38 @@ Once the order is ready, the transaction can be **captured,** after which the pa
 
 ### Allowed Shipping Countries
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH) & the Nethlerlands (NL)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH) & the Nethlerlands (NL)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.
 Select the allowed shipping countries according to your Wirecard contract.
 
 ### Allowed Billing Countries
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH) & the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH) & the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.
 Select the allowed billing countries according to your Wirecard contract.
 
 ### Identical Billing/Shipping Address
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if the entered billing and shipping address is identical. This applies whehter **Yes** or **No** is selected.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the entered billing and shipping address is identical. This applies whehter **Yes** or **No** is selected.
 
 ### Allowed Currencies
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.
 Select the allowed currencies according to your Wirecard contract.
 After the selection is saved by clicking **Save**, the input fields for additional currencies are shown and need to be set correctly.
 A separate MAID/secret key and username/password configuration per selected currency is required. The configuration for each currency can be tested by clicking the **Test Credentials** button.
 
 ### Minimum Amount
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if the total order amount is higher than the minimum value set here.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the total order amount is higher than the minimum value set here.
 Select the minimum amount according to your Wirecard contract.
 
 ### Maximum Amount
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if the total order amount is lower than the maximum value set here.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the total order amount is lower than the maximum value set here.
 Select the maximum amount according to your Wirecard contract.
 
 ### Trusted Shop
 
-During checkout, the consumer can choose Guaranteed Invoice (Payolution) only, if the consumer acknowledges the usage of personal data for identity and credit. This applies whether **Yes** or **No** is selected.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the consumer acknowledges the usage of personal data for identity and credit. This applies whether **Yes** or **No** is selected.
 
 ## Descriptor
 

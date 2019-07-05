@@ -27,11 +27,15 @@ If you need any help, contact [Wirecard Support](Contact-Information) for free.
 The Wirecard OXID Module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
+- [Alipay Cross-border](Alipay-Cross-border)
 - [eps-Überweisung](eps‐Überweisung)
 - [iDEAL](iDEAL)
 - [giropay](giropay)
-- [Guaranteed Invoice (Payolution)](Guaranteed-Invoice-Payolution)
+- [Guaranteed Invoice (Payolution B2B)](Guaranteed-Invoice-Payolution-B2B)
+- [Guaranteed Invoice (Payolution B2C)](Guaranteed-Invoice-Payolution-B2C)
 - [Guaranteed Invoice by Wirecard](Guaranteed-Invoice-by-Wirecard)
+- [Payment in Advance](Payment-in-Advance)
+- [Payment on Invoice](Payment-on-Invoice)
 - [PayPal](PayPal)
 - [SEPA Credit Transfer](SEPA-Credit-Transfer)
 - [SEPA Direct Debit](SEPA-Direct-Debit)

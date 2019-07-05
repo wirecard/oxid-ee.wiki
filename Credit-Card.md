@@ -34,6 +34,26 @@ You can also require Non 3D Secure for all payments by entering only your **MAID
 
 In this case, the set limits are not considered, and all payments are processed with Non 3D Secure.
 
+## One-Click Checkout
+
+![[One Click Checkout]](img/one_click_checkout.png)
+
+Credit Card payments with the Wirecard extension support *recurring payments,* which allow consumers to check out without having to re-enter their credit card details.
+
+### One-Click Checkout
+
+If this feature is **Enabled,** consumers will be asked to save their credit card details for later use (recurring payments, one-click checkout).
+
+**Credit Card** will be listed as one of the available payment methods the next time the consumer proceeds to the checkout. Credit card details do not have to be modified and can be deleted at any time.
+
+### Allow Shipping Address Change
+
+For security purposes the extension checks if the shipping address of a consumer has changed since their last order.
+
+* If this feature is **Enabled,** consumers can use their existing credit cards even after their shipping address has changed between orders.
+
+* If this feature is **Disabled,** consumers will have to re-enter their credit card details if their shipping address has changed between orders.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their credit card company. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
