@@ -50,9 +50,13 @@ Select the minimum amount according to your Wirecard contract.
 During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the total order amount is lower than the maximum value set here.
 Select the maximum amount according to your Wirecard contract.
 
-### Trusted Shop
+### Require Consent
 
 During checkout, the consumer can choose Guaranteed Invoice (Payolution B2C) only, if the consumer acknowledges the usage of personal data for identity and credit. This applies whether **Yes** or **No** is selected.
+
+### Payolution URL
+
+If "Require consent" is set to **Yes**, it is required to input a Payolution URL. Otherwise, Payolution URL can remain empty.
 
 ## Descriptor
 
