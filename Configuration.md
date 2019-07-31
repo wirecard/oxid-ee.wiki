@@ -39,8 +39,11 @@ Some input fields (Name, Payment Description, Fields) need to be set individuall
 
 1. Select **Shop Settings/Payment Methods.**
 2. Click on any payment method (i.e. SEPA Credit Transfer) to open the configuration page:</br>
-3. Select the language you want to change</br>
-4. Change input field</br>
-5. Save</br>
-    [![Payment Method Configuration](img/thumbs/Payment_Method_Configuration_700px.png)](img/Payment_Method_Configuration.png)</br>
+3. **Optional if new language** Select the language from which you want to copy the values (i.e. English)</br>
+4. **Optional if new language** Select the language for which you want to add the values (i.e. Français)</br>
+5. **Optional if new language** Click Copy to</br>
+6. Select the language you want to change</br>
+7. Change input fields</br>
+8. Save</br>
 
+[![Payment Method Configuration](img/thumbs/Payment_Method_Configuration_700px.png)](img/Payment_Method_Configuration.png)</br>
