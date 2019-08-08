@@ -76,7 +76,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
-![Wirecard Payment Gateway Transactiondetails](img/SEPA_Direct_Debit_Post_Processing_options.png)
+![Wirecard Payment Gateway Transaction Details](img/SEPA_Direct_Debit_Post_Processing_options.png)
 
 SEPA Direct Debit requires some time to confirm a transaction. _Transactions are only visible in the transaction table if they have been confirmed as successful._
 

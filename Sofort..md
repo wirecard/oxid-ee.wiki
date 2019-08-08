@@ -45,7 +45,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
-![Wirecard Payment Gateway Transactiondetails](img/Sofort_Post_Processing_options.png)
+![Wirecard Payment Gateway Transaction Details](img/Sofort_Post_Processing_options.png)
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
