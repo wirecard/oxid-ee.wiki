@@ -10,13 +10,13 @@ payolution is an Austrian financial service provider offering Guaranteed Invoice
    [![Wirecard Guaranteed Invoice (Payolution B2C) Configuration](img/thumbs/Guaranteed-Invoice-Payolution-B2C_Configuration_700px.png)](img/Guaranteed-Invoice-Payolution-B2C_Configuration.png)
 
 ## Descriptor
-   
+
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
-   
+
 The response for each authorization request returns an individual string (an alphanumerical code, starting with DG) in the field **Descriptor.** The descriptor must be printed on all invoice documents and saved by the shop (as it must be used by the consumer on bank transfers; German: "Verwendungszweck").­­
-   
+
 This applies whether the descriptor is set to **Yes** or **No.**
-   
+
 ## Send Additional Information
 
 If this feature is set to **Yes,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
@@ -40,7 +40,7 @@ Select the allowed shipping countries according to your Wirecard contract.
 
 ### Allowed Billing Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2C) only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.
+During checkout, the consumer can choose Guaranteed Invoice by payolution (B2C) only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system. </br>
 Select the allowed billing countries according to your Wirecard contract.
 
 ### Identical Billing/Shipping Address
@@ -57,7 +57,7 @@ If **Require Consent** is set to **Yes,** you must provide a payolution URL. Oth
 
 ### Allowed Currencies
 
-DDuring checkout, the consumer can choose Guaranteed Invoice by payolution (B2C) only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
+During checkout, the consumer can choose Guaranteed Invoice by payolution (B2C) only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
 Select the allowed currencies according to your Wirecard contract.
 
 Once you click **Save,** input fields for additional currencies are displayed and have to be set correctly.

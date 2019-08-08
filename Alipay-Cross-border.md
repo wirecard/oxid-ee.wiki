@@ -7,7 +7,7 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 2. Scroll down to **Wirecard Alipay Cross-border.**</br>
    ![edit](img/alipay_option.png)
 
-3. Click **Wirecard Alipay Cross-border** to open the Wirecard Alipay Cross-border configuration page:</br>
+3. Click **Wirecard Alipay Cross-border** to open the Alipay Cross-border configuration page:</br>
 [![Payment in Advance Configuration](img/thumbs/alipay_config.png)](img/alipay_config.png)  
 
 ## Descriptor
@@ -20,7 +20,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
   - Allowed characters: `umlaut`, `0-9`, `a-z`, `A-Z`,` `, `+`, `,`, `-`, `.`
   - Max. length: 27 characters
 
-Enable this feature to send the descriptor with each request/response.
+Set this feature to **Yes** to send the descriptor with each request/response.
 
 ## Send Additional Information
 
@@ -38,8 +38,8 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 
 ## Payment Action
 
-Alipay Cross-border transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border. 
- 
+Alipay Cross-border transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Alipay Cross-border.
+
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
 # Supported Post-Processing Operations

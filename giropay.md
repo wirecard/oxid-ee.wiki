@@ -37,7 +37,7 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 
 ## Payment Action
 
-giropay transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for giropay.
+giropay transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method giropay.
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 

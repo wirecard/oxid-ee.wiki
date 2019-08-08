@@ -7,7 +7,7 @@ With Payment In Advance, the consumer places an order and pays after receiving t
 2. Scroll down to **Wirecard Payment In Advance.**</br>
    ![edit](img/pia_option.png)
 
-3. Click **Wirecard Payment In Advance** to open the Payment in Advance configuration page:</br>
+3. Click **Wirecard Payment In Advance** to open the Payment In Advance configuration page:</br>
 [![Payment in Advance Configuration](img/thumbs/pia_config.png)](img/pia_config.png)
 
 ## Descriptor
