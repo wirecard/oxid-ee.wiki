@@ -9,6 +9,10 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 3. Click **Wirecard iDEAL** to open the iDEAL configuration page:</br>
    [![iDEAL Configuration](img/thumbs/iDEAL_Configuration_700px.png)](img/iDEAL_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose iDEAL only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

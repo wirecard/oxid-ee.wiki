@@ -10,6 +10,10 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 3. Click **Wirecard Alipay Cross-border** to open the Alipay Cross-border configuration page:</br>
 [![Payment in Advance Configuration](img/thumbs/alipay_config.png)](img/alipay_config.png)  
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Alipay Cross-border only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

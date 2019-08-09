@@ -9,6 +9,10 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 3. Click **Wirecard Guaranteed Invoice by Wirecard** to open the Guaranteed Invoice by Wirecard configuration page:</br>
    [![Wirecard Guaranteed Invoice by Wirecard Configuration](img/thumbs/Guaranteed-Invoice-by-Wirecard_Configuration_700px.png)](img/Guaranteed-Invoice-by-Wirecard_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
@@ -35,32 +39,22 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 
 ### Allowed Currencies
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
 Select the allowed currencies according to your Wirecard contract.
 
 ### Allowed Shipping Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.</br>
 Select the allowed shipping countries according to your Wirecard contract.
 
 ### Allowed Billing Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.</br>
 Select the allowed billing countries according to your Wirecard contract.
 
 ### Identical Billing/Shipping Address
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if the entered billing and shipping address are identical. This applies whether **Yes** or **No** is selected.
-
-<!--### Minimum Amount
-
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if the total order amount is higher than the minimum value set here.
-Select the minimum amount according to your Wirecard contract.
-
-### Maximum Amount
-
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only, if the total order amount is lower than the maximum value set here.
-Select the maximum amount according to your Wirecard contract.-->
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if the entered billing and shipping address are identical. This applies whether **Yes** or **No** is selected.
 
 ## Payment Action
 

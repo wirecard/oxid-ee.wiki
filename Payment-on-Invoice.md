@@ -10,6 +10,10 @@ With Payment On Invoice, payment is made on receipt of goods or services. An inv
 3. Click **Wirecard Payment On Invoice** to open the Payment On Invoice configuration page:</br>
 [![Payment on Invoice Configuration](img/thumbs/poi_config.png)](img/poi_config.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Payment On Invoice only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

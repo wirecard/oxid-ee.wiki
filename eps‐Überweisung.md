@@ -9,6 +9,10 @@ eps-Überweisung (electronic payment standard) is one of the most popular e-comm
 3. Click **Wirecard eps-Überweisung** to open the eps-Überweisung configuration page:</br>
    [![eps-Überweisung Configuration](img/thumbs/eps-UEberweisung_Configuration_700px.png)](img/eps-UEberweisung_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose eps-Überweisung only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

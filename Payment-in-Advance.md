@@ -10,6 +10,10 @@ With Payment In Advance, the consumer places an order and pays after receiving t
 3. Click **Wirecard Payment In Advance** to open the Payment In Advance configuration page:</br>
 [![Payment in Advance Configuration](img/thumbs/pia_config.png)](img/pia_config.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Payment In Advance only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

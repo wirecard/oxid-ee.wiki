@@ -9,6 +9,10 @@ giropay is a popular e-commerce payment method in Germany. Consumers can make on
 3. Click **Wirecard giropay** to open the giropay configuration page:</br>
    [![giropay Configuration](img/thumbs/giropay_Configuration_700px.png)](img/giropay_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose giropay only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.

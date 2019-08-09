@@ -9,6 +9,10 @@ PayPal is a global e-commerce business, processing internet payments and money t
 3. Click **Wirecard PayPal** to open the PayPal configuration page:</br>
    [![PayPal Configuration](img/thumbs/PayPal_Configuration_700px.png)](img/PayPal_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose PayPal only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Shopping Basket
 
 As a service for the consumers, PayPal supports the display of the shopping basket's content during checkout. To enable this feature, set the **Shopping Basket** to **Yes.**

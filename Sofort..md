@@ -9,6 +9,10 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 3. Click **Wirecard Sofort.** to open the Sofort configuration page:</br>
     [![Sofort. Configuration](img/thumbs/Sofort_Configuration_700px.png)](img/Sofort_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Sofort only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  

@@ -9,6 +9,10 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 3. Click **Wirecard Credit Card** to open the Credit Card configuration page:</br>
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Credit Card only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Non 3D Secure and 3D Secure Limits
 
 Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3D Secure and 3D Secure limits.

@@ -25,6 +25,10 @@ An Austrian merchant needs to apply for a Creditor ID at the Österreichische Na
 
 _Note: The SEPA Mandate field is a multi-language configuration field. For more details on multi-language configuration fields, please see the [Configuration](Configuration) page._
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose SEPA Direct Debit only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.
