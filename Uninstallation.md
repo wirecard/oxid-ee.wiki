@@ -5,7 +5,7 @@ This module follows the standard OXID rules. Create a full backup of your shop e
 ## Uninstalling the Module
 
 1. Navigate to **Extensions/Modules** and click **Deactivate:**
-   [![Deactivate Module](img/thumbs/Uninstallation_1_700px.png)](img/Uninstallation_1.png)
+   [![Deactivate Module](img/thumbs/Uninstallation_1_700px_newlogo.jpg)](img/Uninstallation_1_newlogo.jpg)
 
 2. After deactivation, navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
 
