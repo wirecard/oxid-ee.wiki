@@ -20,7 +20,7 @@ Install the following PHP libraries/modules:
 
 ## Installing the Module
 
-1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
+1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
 
 2. Add the dependency via Composer: `composer require wirecard/oxid-ee`  
 

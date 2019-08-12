@@ -6,7 +6,7 @@ This module follows the standard OXID rules. Before updating, we recommend creat
 
 ## Updating the Module
 
-1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
+1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
 
 2. Update the module via Composer:</br>
 `composer update wirecard/oxid-ee`
