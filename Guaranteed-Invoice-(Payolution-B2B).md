@@ -1,17 +1,17 @@
 payolution is an Austrian financial service provider offering Guaranteed Invoice and Installment as white label solutions for online shops in Austria, Germany, Switzerland, and the Netherlands.
 
-# Guaranteed Invoice by payolution (B2B) Configuration
+# Guaranteed Invoice (Payolution B2B) Configuration
 
 1. Select **Shop Settings/Payment Methods.**
 2. Scroll down to **Wirecard Guaranteed Invoice (Payolution B2B).**</br>
    ![List of payments](img/payolution_b2b_option.png)
 
-3. Click **Wirecard Guaranteed Invoice (Payolution B2B)** to open the Guaranteed Invoice by payolution (B2B) configuration page:</br>
+3. Click **Wirecard Guaranteed Invoice (Payolution B2B)** to open the Guaranteed Invoice (Payolution B2B) configuration page:</br>
    [![Wirecard Guaranteed Invoice (Payolution B2B) Configuration](img/thumbs/Guaranteed-Invoice-Payolution-B2B_Configuration_700px.png)](img/Guaranteed-Invoice-Payolution-B2B_Configuration.png)
 
 ## Purchase Price From/To
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
 
 ## Descriptor
 
@@ -39,21 +39,21 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 
 ### Allowed Shipping Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.</br>
 Select the allowed shipping countries according to your Wirecard contract.
 
 ### Allowed Billing Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE), Austria (AT), Switzerland (CH), and the Nethlerlands (NL)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.</br>
 Select the allowed billing countries according to your Wirecard contract.
 
 ### Identical Billing/Shipping Address
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if the entered billing and shipping address are identical. This applies whether **Yes** or **No** is selected.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if the entered billing and shipping address are identical. This applies whether **Yes** or **No** is selected.
 
 ### Require Consent
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if they acknowledge the usage of personal data for identity and credit. This applies whether **Yes** or **No** is selected.
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if they acknowledge the usage of personal data for identity and credit. This applies whether **Yes** or **No** is selected.
 
 ### Payolution URL
 
@@ -61,7 +61,7 @@ If **Require Consent** is set to **Yes,** you must provide a payolution URL. Oth
 
 ### Allowed Currencies
 
-During checkout, the consumer can choose Guaranteed Invoice by payolution (B2B) only if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
+During checkout, the consumer can choose Guaranteed Invoice (Payolution B2B) only if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
 Select the allowed currencies according to your Wirecard contract.
 
 Once you click **Save,** input fields for additional currencies are displayed and have to be set correctly.
@@ -71,7 +71,7 @@ _Note: A separate MAID/Secret Key and Username/Password configuration per select
 
 ## Payment Action
 
-Guaranteed Invoice by payolution (B2B) transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by payolution (B2B).
+Guaranteed Invoice (Payolution B2B) transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice (Payolution B2B).
 
 After authorization by the consumer, the order can be prepared for shipping. The required payment reference for your invoice can be found in the transaction detail view as **Descriptor.**
 
