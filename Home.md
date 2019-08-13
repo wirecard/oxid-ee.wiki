@@ -24,18 +24,23 @@ If you need any help, contact [Wirecard Support](Contact-Information) for free.
 
 ## Going Live
 
-To be able to process financial transactions, you need to obtain production credentials.
+To be able to process financial transactions, you need to obtain production credentials. Sign up
+for our [Checkout Portal](https://dashboard.checkoutportal.com/en_GB/transaction-fee-calculator?reseller_id=9283vbz7t89c9csraxy16ref) to receive your credentials and go live.
 
 ## Supported Payment Methods
 
 The Wirecard OXID Module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
+- [Alipay Cross-border](Alipay-Cross-border)
 - [eps-Überweisung](eps‐Überweisung)
-- [iDEAL](iDEAL)
 - [giropay](giropay)
-- [Guaranteed Invoice (Payolution)](Guaranteed-Invoice-Payolution)
+- [Guaranteed Invoice by payolution (B2B)](Guaranteed-Invoice-by-payolution-(B2B))
+- [Guaranteed Invoice by payolution (B2C)](Guaranteed-Invoice-by-payolution-(B2C))
 - [Guaranteed Invoice by Wirecard](Guaranteed-Invoice-by-Wirecard)
+- [iDEAL](iDEAL)
+- [Payment In Advance](Payment-In-Advance)
+- [Payment On Invoice](Payment-On-Invoice)
 - [PayPal](PayPal)
 - [SEPA Credit Transfer](SEPA-Credit-Transfer)
 - [SEPA Direct Debit](SEPA-Direct-Debit)
