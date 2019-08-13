@@ -59,4 +59,4 @@ We are glad to be of help from Monday to Friday from 9:00 to 18:00 (SGT).
 ## Questions/Suggestions?
 
 Are you missing important information in this documentation? Please contact [Wirecard TecDoc](mailto:docs@wirecard.com).
-Your comments and suggestions will be greatly appreciated and help improving our solutions and documentation.
+Your comments and suggestions will be greatly appreciated and help to improve our solutions and documentation.

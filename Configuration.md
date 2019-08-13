@@ -35,7 +35,7 @@ For further payment-method-specific configuration, go to the respective payment 
 
 ### Multi-Language Configuration Fields
 
-Some input fields such as _Name_, _Payment Description_ and _Fields_ have to be configured individually for each installed language, to do so:
+Some input fields such as **Name,** **Payment Description** and **Fields** have to be configured individually for each installed language, to do so:
 
 1. Select **Shop Settings/Payment Methods.**
 2. Click on any payment method (e.g. SEPA Direct Debit) to open the configuration page.
