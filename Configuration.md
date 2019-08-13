@@ -33,14 +33,15 @@ Depending on the payment method, you can execute either:
 
 For further payment-method-specific configuration, go to the respective payment method configuration page.
 
-### Multilanguage Configuration Fields
+### Multi-Language Configuration Fields
 
-Some input fields (Name, Payment Description, Fields) need to be set individually for every installed language, to do so:
+Some input fields such as **Name,** **Payment Description** and **Fields** have to be configured individually for each installed language, to do so:
 
 1. Select **Shop Settings/Payment Methods.**
-2. Click on any payment method (i.e. SEPA Credit Transfer) to open the configuration page:</br>
-3. Select the language you want to change</br>
-4. Change input field</br>
-5. Save</br>
-    [![Payment Method Configuration](img/thumbs/Payment_Method_Configuration_700px.png)](img/Payment_Method_Configuration.png)</br>
+2. Click on any payment method (e.g. SEPA Direct Debit) to open the configuration page.
+3. Select the language you want to copy the values from (here: English) from the **In Language** drop-down list .
+4. Select the language you want to add the values to (here: Français) from the drop-down list in the following line.
+5. Click **Copy to.**
+6. Click **Save.**
 
+[![Payment Method Configuration](img/thumbs/Payment_Method_Configuration_700px.png)](img/Payment_Method_Configuration.png)</br>

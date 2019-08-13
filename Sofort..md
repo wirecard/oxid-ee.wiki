@@ -9,6 +9,10 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 3. Click **Wirecard Sofort.** to open the Sofort configuration page:</br>
     [![Sofort. Configuration](img/thumbs/Sofort_Configuration_700px.png)](img/Sofort_Configuration.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Sofort only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Descriptor
 
 The descriptor is the text representing an order on the consumer's bank statement issued by their bank. It provides information for the consumer, as it associates a specific debit on the consumer's account with the respective purchase in your shop.  
@@ -45,7 +49,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
-![Wirecard Payment Gateway Transactiondetails](img/Sofort_Post_Processing_options.png)
+![Wirecard Payment Gateway Transaction Details](img/Sofort_Post_Processing_options.png)
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 

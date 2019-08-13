@@ -1,6 +1,6 @@
-SEPA Credit Transfer is not a payment method in the traditional sense. It is used to execute the payment action **Refund** for other supported payment methods: [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort.](Sofort.)
+SEPA Credit Transfer is not a payment method in the traditional sense. It is used to execute the payment action **Refund** for other supported payment methods: [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort.](Sofort.)
 
-SEPA Credit Transfer needs to be set up correctly in order for you to be able to execute refunds for [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort.](Sofort.)
+SEPA Credit Transfer needs to be set up correctly in order for you to be able to execute refunds for [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort.](Sofort.)
 
 # SEPA Credit Transfer Configuration
 
@@ -11,7 +11,7 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 3. Click **Wirecard SEPA Credit Transfer** to open the SEPA Credit Transfer configuration page:</br>
    [![SEPA Credit Transfer Configuration](img/thumbs/SEPA_Credit_Transfer_Configuration_700px.png)](img/SEPA_Credit_Transfer_Configuration.png)
 
-SEPA Credit Transfer is used to carry out a refund for the payment methods [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort](Sofort.), i.e. to return funds to the consumer if delivered goods are faulty or do not meet consumers' expectations.
+SEPA Credit Transfer is used to carry out a refund for the payment methods [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit) and [Sofort](Sofort.), i.e. to return funds to the consumer if delivered goods are faulty or do not meet consumers' expectations.
 
 The following fields are _mandatory:_
 

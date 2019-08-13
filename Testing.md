@@ -22,6 +22,24 @@ After the installation process has been completed, these test credentials are au
 | ----- | ---------------- | ----------- | --- | ------------ |
 | Visa  | 4012000300001003 | 01/2023     | 003 | wirecard     |
 
+### Testing Alipay Cross-border Payments
+
+| Account Name | Password | Payment Password |
+| ------------ | -------- | ---------------- |
+| alipaytest20091@gmail.com | 111111 | 111111 |
+
+### Testing Guaranteed Invoice by Wirecard Payments
+
+Enter a date of birth (Minimum age: 18).
+
+### Testing iDEAL Payments
+
+Choose a bank and confirm the transaction. No further input required.
+
+### Testing Payment On Invoice/ Payment in Advance Payments
+
+No further input required.
+
 ### Testing PayPal Payments
 
 | Account Name   | Username                   | Password      |

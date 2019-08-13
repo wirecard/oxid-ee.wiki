@@ -9,6 +9,10 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 3. Click **Wirecard Credit Card** to open the Credit Card configuration page:</br>
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
+## Purchase Price From/To
+
+During checkout, the consumer can choose Credit Card only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
+
 ## Non 3D Secure and 3D Secure Limits
 
 Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3D Secure and 3D Secure limits.
@@ -33,6 +37,26 @@ You can also require Non 3D Secure for all payments by entering only your **MAID
 ![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
 
 In this case, the set limits are not considered, and all payments are processed with Non 3D Secure.
+
+## One-Click Checkout
+
+![[One Click Checkout]](img/one_click_checkout.png)
+
+Credit Card payments with the Wirecard extension support *recurring payments,* which allow consumers to check out without having to re-enter their credit card details.
+
+### One-Click Checkout
+
+If this feature is **Enabled,** consumers will be asked to save their credit card details for later use (recurring payments, one-click checkout).
+
+**Credit Card** will be listed as one of the available payment methods the next time the consumer proceeds to the checkout. Credit card details do not have to be modified and can be deleted at any time.
+
+### Allow Shipping Address Change
+
+For security purposes the extension checks if the shipping address of a consumer has changed since their last order.
+
+* If this feature is **Enabled,** consumers can use their existing credit cards even after their shipping address has changed between orders.
+
+* If this feature is **Disabled,** consumers will have to re-enter their credit card details if their shipping address has changed between orders.
 
 ## Descriptor
 
@@ -97,7 +121,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
-![Wirecard Payment Gateway Transactiondetails](img/Credit_Card_Post_Processing_options.png)
+![Wirecard Payment Gateway Transaction Details](img/Credit_Card_Post_Processing_options.png)
 
 Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:
 

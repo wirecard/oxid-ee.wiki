@@ -20,7 +20,7 @@ Install the following PHP libraries/modules:
 
 ## Installing the Module
 
-1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`
+1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
 
 2. Add the dependency via Composer: `composer require wirecard/oxid-ee`  
 
@@ -30,7 +30,7 @@ Install the following PHP libraries/modules:
    ![Module admin page](img/Installation_1.png)
 
 4. **Activate** the module:
-   [![Module activation](img/thumbs/Installation_2_700px.png)](img/Installation_2.png)
+   [![Module activation](img/thumbs/Installation_2_700px_newlogo.jpg)](img/Installation_2_newlogo.jpg)
 
 5. The module is pre-configured with default test data, so you are ready to initiate your first test payment. However, we recommend adapting the configuration to your needs.
 

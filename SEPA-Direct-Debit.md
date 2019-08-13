@@ -15,9 +15,6 @@ _On this page SEPA Direct Debit always refers to SEPA Direct Debit Core._
 
 SEPA Direct Debit requires a Creditor ID to create a SEPA Direct Debit Mandate and supports configuration fields for creditor name and creditor city to be displayed in the mandate.
 
-<!--To enter the merchant's data select **Master Settings/Core Settings**
-[![Merchant Configuration](img/thumbs/Merchant_Configuration_700px.png)](img/Merchant_Configuration.png)-->
-
 In order to be able to offer SEPA Direct Debit as a payment method, you have to apply for a Creditor Identifier. The Creditor ID is a mandatory identifier for anyone who wants to offer SEPA Direct Debit. It allows consumers to be able to manage their mandates with merchants more easily. SEPA Direct Debit supports configuration for the creditor name and the creditor city to be displayed in the mandate.
 
 This strongly depends on the local rules and regulations. Depending on the country of origin, the merchant may need to apply for the Creditor ID at a tax office, local authority, or another organization.
@@ -26,9 +23,11 @@ A German merchant needs to apply for a Creditor ID at the Bundesbank Deutschland
 
 An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
 
-<!--[![SEPA Creditor](img/thumbs/SEPA_Direct_Debit_Configuration_Mandate_700px.png)](img/SEPA_Direct_Debit_Configuration_Mandate.png)-->
+_Note: The SEPA Mandate field is a multi-language configuration field. For more details on multi-language configuration fields, please see the [Configuration](Configuration) page._
 
-The SEPA Mandate field is a **Multilanguage Configuration Fields**, for more information see [Configuration](Configuration) page.
+## Purchase Price From/To
+
+During checkout, the consumer can choose SEPA Direct Debit only if the total purchase price is within the specified limits. Select the limits according to your Wirecard contract.
 
 ## Descriptor
 
@@ -81,7 +80,7 @@ To access post-processing operations, go to **Wirecard Transactions** to open th
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
 Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
-![Wirecard Payment Gateway Transactiondetails](img/SEPA_Direct_Debit_Post_Processing_options.png)
+![Wirecard Payment Gateway Transaction Details](img/SEPA_Direct_Debit_Post_Processing_options.png)
 
 SEPA Direct Debit requires some time to confirm a transaction. _Transactions are only visible in the transaction table if they have been confirmed as successful._
 
