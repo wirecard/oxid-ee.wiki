@@ -24,8 +24,7 @@ If you need any help, contact [Wirecard Support](Contact-Information) for free.
 
 ## Going Live
 
-To process financial transactions, you need to get production credentials. Sign up
-for our [Checkout Portal](https://dashboard.checkoutportal.com/en_GB/transaction-fee-calculator?reseller_id=9283vbz7t89c9csraxy16ref) to receive your credentials and go live.
+To process financial transactions, you need to get production credentials. Simply register in our [Wirecard Checkout Portal](https://dashboard.checkoutportal.com/en_GB/transaction-fee-calculator?reseller_id=9283vbz7t89c9csraxy16ref) to receive your credentials and go live.
 
 ## Supported Payment Methods
 
