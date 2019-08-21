@@ -22,6 +22,10 @@ Test the Wirecard OXID Module now - _no costs, no charges, no contract, no commi
 The module is pre-configured with test data, so just install it and get started.
 If you need any help, contact [Wirecard Support](Contact-Information) for free.
 
+## Going Live
+
+To process financial transactions, you need to get production credentials. Simply register in our [Wirecard Checkout Portal](https://dashboard.checkoutportal.com/en_GB/transaction-fee-calculator?reseller_id=9283vbz7t89c9csraxy16ref) to receive your credentials and go live.
+
 ## Supported Payment Methods
 
 The Wirecard OXID Module supports the following payment methods:
