@@ -9,14 +9,15 @@ Install/activate on your web server:
 
 Install the following PHP libraries/modules:
 
+- simplexml
 - cURL
-- GD Library
-- Intl
-- mbstrings
-- mcrypt
-- XML
 - ZIP
 - zlib
+- GD Library
+- mcrypt
+- mbstrings
+- XML 
+- Intl
 
 ## Installing the Module
 
