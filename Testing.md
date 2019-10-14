@@ -49,7 +49,7 @@ No further input required.
 ### Testing SEPA Direct Debit Payments
 | Name     | IBAN               |
 | -------- | ------------------ |
-| Jane Doe | DE98ZZZ09999999999 |
+| Jane Doe | DE42512308000000060004 |
 
 
 ### Testing Sofort. Payments
