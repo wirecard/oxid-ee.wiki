@@ -7,6 +7,8 @@ There are various shop systems allowing consumers to buy goods or services onlin
 - Install it in your shop system.
 - Configure it to your needs.
 
+Some shop systems refer to these shop extensions as "module", "plugin", "add-on", "cartridge", "app" or as "integration".
+
 Wirecard Shop Extensions are constantly updated and improved to be compatible with the latest version of the shop systems and to offer you all payment methods available within our Wirecard solutions.
 
 For any questions regarding our extensions, please contact [Wirecard Support](Contact-Information).
