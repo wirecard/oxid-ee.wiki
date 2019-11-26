@@ -1,5 +1,5 @@
 If you have any questions or need further help, please contact our support teams.  
-If you are interested in our solutions or have questions about Wirecard you can get in touch with our sales teams.
+If you are interested in our solutions or have questions about Wirecard, you can get in touch with our sales teams.
 
 ## Australia
 
