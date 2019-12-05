@@ -47,7 +47,7 @@ The Wirecard OXID Module supports the following payment methods:
 
 You can test all listed payment methods for free.
 
-_Note: For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Wirecard. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
+> _For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Wirecard. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
 
 ## Supported Languages
 
