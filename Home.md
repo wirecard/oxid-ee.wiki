@@ -56,5 +56,5 @@ _Note: For real-life transactions you may only use those payment methods you hav
 
 ## Additional Payment Methods
 
-Add more payments methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://doc.wirecard.com).
+Add more payment methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://doc.wirecard.com).
 Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.
