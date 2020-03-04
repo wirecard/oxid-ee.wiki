@@ -26,7 +26,7 @@ After the installation process has been completed, these test credentials are au
 
 | Account Name | Password | Payment Password |
 | ------------ | -------- | ---------------- |
-| alipaytest20091@gmail.com | 111111 | 111111 |
+| alipaytest20091<span></span>@gmail.com | 111111 | 111111 |
 
 ### Testing Guaranteed Invoice by Wirecard Payments
 
@@ -44,7 +44,7 @@ No further input required.
 
 | Account Name   | Username                   | Password      |
 | -------------- | -------------------------- | ------------- |
-| WD PayPal TEST | paypal.buyer2@wirecard.com | Wirecardbuyer |
+| WD PayPal TEST | paypal.buyer2<span></span>@wirecard.com | Wirecardbuyer |
 
 ### Testing SEPA Direct Debit Payments
 | Name     | IBAN               |
