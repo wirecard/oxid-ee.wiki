@@ -44,7 +44,7 @@ In this case, the set limits are not considered, and all payments are processed 
 
 Credit Card payments with the Wirecard extension support *recurring payments,* which allow consumers to check out without having to re-enter their credit card details.
 
-### One-Click Checkout
+### Enable One-Click Checkout
 
 If this feature is **Enabled,** consumers will be asked to save their credit card details for later use (recurring payments, one-click checkout).
 
