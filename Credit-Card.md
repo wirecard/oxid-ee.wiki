@@ -44,7 +44,7 @@ In this case, the set limits are not considered, and all payments are processed 
 
 Credit Card payments with the Wirecard extension support *recurring payments,* which allow consumers to check out without having to re-enter their credit card details.
 
-### One-Click Checkout
+### Enable One-Click Checkout
 
 If this feature is **Enabled,** consumers will be asked to save their credit card details for later use (recurring payments, one-click checkout).
 
@@ -114,6 +114,20 @@ Credit Card payment can be performed using two different payment actions:
 
 - This payment action triggers the transaction type **purchase** for payment method Credit Card.
 - The order created in OXID order management will be labeled as **Processing.**
+
+## Challenge Indicator
+Use this feature to set your preference whether or not each credit card transaction should be subject to [**S**trong **C**ustomer **A**uthentication (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+
+> _The [**P**ayment **S**ervices **D**irective 2 (PSD2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) aims to reduce fraud in the European e-commerce sector. It makes SCA mandatory for consumer-initiated online payments._
+
+Available options:
+
+* **No preference** (default).
+* **No challenge requested:** Select this option if you do not want to request SCA for each credit card transaction. Selecting this option may lead to a higher conversion rate, but could also increase the probability of fraud.
+
+  > _No shift of liability takes place._
+
+* **Challenge requested:** Select this option to request SCA for each credit card transaction. Selecting this option may help to reduce fraud, but could also lead to a lower conversion rate.
 
 # Supported Post-Processing Operations
 
