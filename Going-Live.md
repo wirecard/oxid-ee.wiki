@@ -9,9 +9,10 @@ Open the [payment-method-specific configuration page](Configuration):
 
 ![Going Live](img/Going_Live.png)
 
-- Enter the **Wirecard Server Address (URL)** according to your Wirecard contract.
-- Enter the **Username** according to your Wirecard contract.
-- Enter the **Password** according to your Wirecard contract.
-- Enter the **Merchant Account ID (MAID)** according to your Wirecard contract.
-- Enter the **Secret Key** according to your Wirecard contract.
-- (For Credit Card, enter the **3D Secure MAID** and **3D Secure Secret Key** according to your Wirecard contract.)
+* Enter the **Wirecard Server Address (URL)** according to your Wirecard contract.
+* (For Credit Card, enter the **Wirecard Payment Page v2 Address (WPP v2 URL)** according to your Wirecard contract.)
+* Enter the **Username** according to your Wirecard contract.
+* Enter the **Password** according to your Wirecard contract.
+* Enter the **Merchant Account ID (MAID)** according to your Wirecard contract.
+* Enter the **Secret Key** according to your Wirecard contract.
+* (For Credit Card, enter the **3D Secure MAID** and **3D Secure Secret Key** according to your Wirecard contract.)
