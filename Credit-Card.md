@@ -26,7 +26,7 @@ The following six examples assist you in setting the limits according to the ord
 
 You can also require 3D Secure for all payments by entering only your **3D Secure MAID** and **3D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
 
-![Configuration for 3-D Secure](img/Credit_Card_Configuration_2.png)
+![Configuration for 3D Secure](img/Credit_Card_Configuration_2.png)
 
 In this case, the set limits are not considered, and all payments are processed with 3D Secure.
 
@@ -34,7 +34,7 @@ In this case, the set limits are not considered, and all payments are processed 
 
 You can also require Non 3D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3D Secure MAID** and **3D Secure Secret Key** fields remain empty:
 
-![Configuration for Non 3-D Secure](img/Credit_Card_Configuration_3.png)
+![Configuration for Non 3D Secure](img/Credit_Card_Configuration_3.png)
 
 In this case, the set limits are not considered, and all payments are processed with Non 3D Secure.
 
