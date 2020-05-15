@@ -61,7 +61,7 @@ Choose a bank and confirm the transaction. No further input required.
 
 > For additional information and test credentials, see [iDEAL Test Credentials](https://doc.wirecard.com/iDEAL_Main.html#iDEAL_TestCredentials).
 
-### Testing Payment On Invoice/Payment In Advance Payments
+### Testing Payment On Invoice / Payment In Advance Payments
 
 No further input required.
 
