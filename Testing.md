@@ -7,7 +7,7 @@ The Wirecard OXID Module is preconfigured with test data for
 * Wirecard Server Address (URL)
     * For testing: `https://api-test.wirecard.com`
     * _For going live, use a production endpoint, e.g. `https://api.wirecard.com`_
-* For Credit Card: Wirecard Payment Page v2 Address (URL WPP v2)
+* For Credit Card: Wirecard Payment Page v2 Address (WPP v2 URL)
     * For testing: `https://wpp-test.wirecard.com`
     * _For going live, use a production endpoint, e.g. `https://wpp.wirecard.com`_
 * Username
