@@ -28,10 +28,10 @@ These are the test credentials for the respective payment method environment:
 | Visa  | 4012000300001003 | 01/2023     | 003 | wirecard     |
 
 > For additional information and test credentials, see
-- [Credit Card Test Credentials](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
-- [Non-3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
-- [3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
-<!-- - [3D Secure 2 Test Credit Cards](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)-->
+> - [Credit Card Test Credentials](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
+> - [Non 3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
+> - [3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
+> - [3D Secure 2 Test Credit Cards](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
 
 ### Testing Alipay Cross-border Payments
 
@@ -40,6 +40,14 @@ These are the test credentials for the respective payment method environment:
 | alipaytest20091<span></span>@gmail.com | 111111 | 111111 |
 
 > For additional information and test credentials, see [Alipay Cross-border Test Credentials](https://doc.wirecard.com/AlipayCrossBorder_Main.html#AlipayCrossBorder_TestCredentials).
+
+### Testing giropay Payments
+
+| BIC | Login data |
+| --- | --- |
+| GENODETT488 | Just click to continue. No further input required.|
+
+> For additional information and test credentials, see [giropay Test Credentials](https://doc.wirecard.com/giropay_Main.html#giropay_TestCredentials).
 
 ### Testing Guaranteed Invoice by Wirecard Payments
 
@@ -53,7 +61,7 @@ Choose a bank and confirm the transaction. No further input required.
 
 > For additional information and test credentials, see [iDEAL Test Credentials](https://doc.wirecard.com/iDEAL_Main.html#iDEAL_TestCredentials).
 
-### Testing Payment On Invoice/ Payment in Advance Payments
+### Testing Payment On Invoice / Payment In Advance Payments
 
 No further input required.
 
