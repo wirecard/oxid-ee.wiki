@@ -6,7 +6,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
   - [Credit Card](Credit-Card)
-  - [Alipay Cross-border](Alipay-Cross-border)
+  - [Alipay Cross-border](Alipay-Cross‐border)
   - [eps-Überweisung](eps‐Überweisung)
   - [giropay](giropay)
   - [Guaranteed Invoice (Payolution B2B)](Guaranteed-Invoice-(Payolution-B2B))

@@ -55,7 +55,7 @@ Click a **Transaction ID** to open the transaction detail view. It shows all ava
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

@@ -31,7 +31,7 @@ To process financial transactions, you need to get production credentials. Simpl
 The Wirecard OXID Module supports the following payment methods:
 
 - [Credit Card](Credit-Card)
-- [Alipay Cross-border](Alipay-Cross-border)
+- [Alipay Cross-border](Alipay-Cross‐border)
 - [eps-Überweisung](eps‐Überweisung)
 - [giropay](giropay)
 - [Guaranteed Invoice (Payolution B2B)](Guaranteed-Invoice-(Payolution-B2B))

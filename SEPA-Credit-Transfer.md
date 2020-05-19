@@ -25,7 +25,7 @@ _Note: The optional feature **cross-MAID** (cross-payment-method referencing) ha
 
 # Supported Post-Processing Operations
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded, and the corresponding order in OXID order management will be updated to status **Refunded.**
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
