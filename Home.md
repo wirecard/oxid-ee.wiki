@@ -54,6 +54,12 @@ You can test all listed payment methods for free.
 - English
 - German
 
+## Wirecard Payment Page v2 Integration
+
+The Wirecard OXID Module offers seamless integration with the [Wirecard Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+The Wirecard Payment Page v2 is an online checkout solution which combines a highly customizable user interface with safe and smooth payment processing. With Wirecard Payment Page v2, you can modify the design and feel of your payment page, thus enhancing the user experience of paying consumers.
+
 ## Additional Payment Methods
 
 Add more payment methods with the [Wirecard PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Wirecard REST API](https://doc.wirecard.com).
