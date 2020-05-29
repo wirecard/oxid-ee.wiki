@@ -19,6 +19,7 @@
   - [SEPA Credit Transfer](SEPA-Credit-Transfer)
   - [SEPA Direct Debit](SEPA-Direct-Debit)
   - [Sofort.](Sofort.)
+- [OXID Checkout](OXID-Checkout)  
 - [Testing](Testing)
 - [Going Live](Going-Live)
 - [Updating](Updating)
