@@ -2,11 +2,13 @@
 
 By default, the OXID checkout page displays the following information:
 
-1. Provided billing address
-2. Provided shipping address
+1. Billing address
+2. Shipping address
 3. Selected [payment method](https://github.com/wirecard/oxid-ee/wiki#supported-payment-methods)
 4. Terms and Conditions section
-5. Cart overview 
+5. Cart overview
+
+[![Checkout Page](img/thumbs/OXID_Checkout_ed_scal.png)](img/OXID_Checkout.png)
 
 
 ### Billing Address
@@ -19,10 +21,10 @@ By default, the OXID checkout page displays the following information:
 - Company
 - Additional Information
 - Street (\*)
-- Street Nr (\*)
-- Zip (\*)
+- Street Nr (\*) <!--Street No-->
+- ZIP (\*)
 - City (\*)
-- Ust-Id
+- Ust-Id <!--(USt ID)-->
 - Country (\*)
 - Telephone
 - Telefax
@@ -33,15 +35,15 @@ By default, the OXID checkout page displays the following information:
 > _Fields marked with (\*) are mandatory for a 3D Secure 2 payment process._
 <!--Fields marked with (*) are required by default.-->
 
-Billing address fields can be changed to required/nonrequired in the backend:   
+You can change the cardinality (i.e. mandatory/optional) of the billing address fields in your admin interface:
 
-1. Login to shop backend
-2. Click the "Master Settings" tab 
-3. Click the "Core Settings" sub tab
-4. Click the "Settings" menu
-5. Collapse the "Other Settings" element
-6. Add/Remove field codes starting with 'oxuser' to 'Mandatory fields in User Registration Form'
-7. Click on "Save" button to save changes
+<!--Billing address fields can be changed to required/nonrequired in the backend:-->
+
+1. Select **Master Settings/Core Settings.**
+2. Click the **Settings** tab.
+3. Open the **Other Settings** section.
+4. Add the field name codes starting with **oxuser** to or remove them from the **Mandatory fields in User Registration Form** (scrollable) list.
+5. Click **Save** to save the changes.
 
 ![Image description](shop_system_screenshots/4.billing_address.png)
 
