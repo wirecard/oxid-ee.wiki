@@ -52,7 +52,7 @@ You can change the cardinality (i.e. mandatory/optional) of the billing address 
 
 **Available fields:**</br>
 - Salutation
-- First Name (/\*)
+- First Name (\*)
 - Last Name (\*)
 - Company
 - Additional Information
@@ -76,29 +76,28 @@ You can change the cardinality (i.e. mandatory/optional) of the shipping address
 4. **Mandatory fields in User Registration Form** (scrollable) list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark (the respective shipping address) fields as mandatory (or to deselect them).
 5. Click **Save** to save the changes.
 
-![Image description](shop_system_screenshots/5.shipping_address.png)
+[![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
 
 
 ### General Terms and Conditions
 
-There are two AGB fields that can be required in the checkout:
+There are two (General Terms and Conditions) fields that can be required during checkout: <!--consider wording-->
 
-1.General Terms and Conditions  
-2.General Terms and Conditions for digital products
+* General Terms and Conditions  
+* General Terms and Conditions for digital products
 
-Enable/Disable the fields in the backend:
+You can enable/disable those fields in the admin panel of your shop:
 
-1. Login to shop backend
-2. Click the "Master Settings" tab 
-3. Click the "Core Settings" sub tab
-4. Click the "Settings" menu
-5. Collapse the "Order" element
-6. Enable/Disable by clicking one of the following checkboxes or both:
-    * 'Users have to confirm terms and conditions for downloadable and intangible products during the check-out'
-    * 'Users have to Confirm General Terms and Conditions during Check-Out'
-7. Click on "Save" button to save changes
+1. Select **Master Settings/Core Settings.**
+2. Click the **Settings** tab.
+3. Open the **Order** section.
+4. Enable/Disable one or both of the following options by checking the (respective) checkbox(es):
 
-![Image description](shop_system_screenshots/6.general_terms_and_conditions.png)  
+  * Users have to Confirm General Terms and Conditions during Check-Out
+  * Users have to confirm terms and conditions for downloadable and intangible products during the check-out
+5. Click **Save** to save the changes.
+
+[![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
 
 
 ### Guest Checkout
