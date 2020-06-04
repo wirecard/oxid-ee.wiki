@@ -21,10 +21,10 @@ By default, the OXID checkout page displays the following information:
 - Company
 - Additional Information
 - Street (\*)
-- Street Nr (\*) <!--Street No-->
+- Street Nr (\*)
 - ZIP (\*)
 - City (\*)
-- Ust-Id <!--(USt ID)-->
+- USt-ID
 - Country (\*)
 - Telephone
 - Telefax
@@ -33,19 +33,19 @@ By default, the OXID checkout page displays the following information:
 - Birthdate
 
 > _Fields marked with (\*) are mandatory for a 3D Secure 2 payment process._
-<!--Fields marked with (*) are required by default.-->
 
 You can change the cardinality (i.e. mandatory/optional) of the billing address fields in the admin panel of your shop:
 
 1. Select **Master Settings/Core Settings.**
 2. Click the **Settings** tab.
 3. Open the **Other Settings** section.
-4. **Mandatory fields in User Registration Form** (scrollable) list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxuser** to mark (the respective billing address) fields as mandatory (or to deselect them).
-5. Click **Save** to save the changes.
+4. **Mandatory fields in User Registration Form** list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxuser** to mark the respective billing address fields as mandatory, or to deselect them.
+  > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ </br>
+  > _Email Address is not included in this list since you cannot change the cardinality of this field._  
 
-> _Email Address is mandatory by default and cannot be changed to optional. / Email Address is a mandatory field by default and cannot be changed to optional._
-
-[![Billing Address Fields](img/thumbs/Billing_Address_Fields_ed_scal.png)](img/Billing_Address_Fields_ed.png)
+  [![Billing Address Fields](img/thumbs/Billing_Address_Fields_ed_scal.png)](img/Billing_Address_Fields_ed.png)
+  
+5. Click **Save** to save the changes.  
 
 
 ### Shipping Address
@@ -57,58 +57,59 @@ You can change the cardinality (i.e. mandatory/optional) of the billing address 
 - Company
 - Additional Information
 - Street (\*)
-- Street Nr (\*) <!--Street No-->
+- Street Nr (\*)
 - ZIP (\*)
 - City (\*)
-- Ust-Id <!--(USt ID)-->
+- USt-ID
 - Country (\*)
 - Telephone
 - Telefax
 
 > _Fields marked with (\*) are mandatory for a 3D Secure 2 payment process._
-<!--Fields marked with (*) are required by default.-->
 
 You can change the cardinality (i.e. mandatory/optional) of the shipping address fields in the admin panel of your shop:
 
 1. Select **Master Settings/Core Settings.**
 2. Click the **Settings** tab.
 3. Open the **Other Settings** section.
-4. **Mandatory fields in User Registration Form** (scrollable) list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark (the respective shipping address) fields as mandatory (or to deselect them).
-5. Click **Save** to save the changes.
+4. **Mandatory fields in User Registration Form** list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark the respective shipping address fields as mandatory, or to deselect them.
+  > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ 
 
-[![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
+  [![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
+  
+5. Click **Save** to save the changes.
 
 
 ### General Terms and Conditions
 
-There are two (General Terms and Conditions) fields that can be required during checkout: <!--consider wording-->
+There are two fields that can be displayed during checkout:
 
 - General Terms and Conditions  
 - General Terms and Conditions for digital products
 
-You can enable/disable those fields in the admin panel of your shop:
+You can enable/disable these fields in the admin panel of your shop:
 
 1. Select **Master Settings/Core Settings.**
 2. Click the **Settings** tab.
 3. Open the **Order** section.
-4. Enable/Disable one or both of the following options by checking the (respective) checkbox(es):
-
+4. Check/Uncheck one or both of the following checkboxes:
   - Users have to Confirm General Terms and Conditions during Check-Out
   - Users have to confirm terms and conditions for downloadable and intangible products during the check-out
-5. Click **Save** to save the changes.
 
-[![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
+  [![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
+  
+5. Click **Save** to save the changes.
 
 
 ### Guest Checkout
 
-Guest checkout can be enabled/disabled in the backend:  
-1. Login to shop backend
-2. Click the "Master Settings" tab 
-3. Click the "Core Settings" sub tab
-4. Click the "System" menu
-5. Collapse the "Order" element
-6. Enable/Disable by clicking checkbox 'Disable Ordering without Registration.'
-7. Click on "Save" button to save changes
+To allow consumers to place orders without an account, enable the guest checkout feature in the admin panel of your shop:
 
-![Image description](shop_system_screenshots/3.guest_checkout.png)
+1. Select **Master Settings/Core Settings.**
+2. Click the **System** tab.
+3. Open the **Order** section.
+4. Uncheck the checkbox **Disable Ordering without Registration.**
+
+  [![Guest Checkout](img/thumbs/Guest_Checkout_ed_scal.png)](img/Guest_Checkout_ed.png)
+
+5. Click **Save** to save the changes.
