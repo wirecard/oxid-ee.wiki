@@ -83,8 +83,8 @@ You can change the cardinality (i.e. mandatory/optional) of the shipping address
 
 There are two (General Terms and Conditions) fields that can be required during checkout: <!--consider wording-->
 
-* General Terms and Conditions  
-* General Terms and Conditions for digital products
+- General Terms and Conditions  
+- General Terms and Conditions for digital products
 
 You can enable/disable those fields in the admin panel of your shop:
 
@@ -93,8 +93,8 @@ You can enable/disable those fields in the admin panel of your shop:
 3. Open the **Order** section.
 4. Enable/Disable one or both of the following options by checking the (respective) checkbox(es):
 
-  * Users have to Confirm General Terms and Conditions during Check-Out
-  * Users have to confirm terms and conditions for downloadable and intangible products during the check-out
+  - Users have to Confirm General Terms and Conditions during Check-Out
+  - Users have to confirm terms and conditions for downloadable and intangible products during the check-out
 5. Click **Save** to save the changes.
 
 [![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
