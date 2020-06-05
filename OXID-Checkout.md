@@ -1,11 +1,11 @@
-## Configuring the OXID Checkout Page
+## Configuring OXID Checkout Details
 
-By default, the OXID checkout page displays the following information:
+By default, the final OXID checkout step displays the following information:
 
 1. Billing address
 2. Shipping address
 3. Selected [payment method](https://github.com/wirecard/oxid-ee/wiki#supported-payment-methods)
-4. Terms and Conditions section
+4. Terms and Conditions
 5. Cart overview
 
 [![Checkout Page](img/thumbs/OXID_Checkout_ed_scal.png)](img/OXID_Checkout.png)
