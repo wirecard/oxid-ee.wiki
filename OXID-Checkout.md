@@ -92,7 +92,7 @@ You can enable/disable these fields in the admin panel of your shop:
 1. Select **Master Settings/Core Settings.**
 2. Click the **Settings** tab.
 3. Open the **Order** section.
-4. Check/Uncheck one or both of the following checkboxes:
+4. Check/Clear one or both of the following checkboxes:
   - Users have to Confirm General Terms and Conditions during Check-Out
   - Users have to confirm terms and conditions for downloadable and intangible products during the check-out
 
@@ -108,7 +108,7 @@ To allow consumers to place orders without an account, enable the guest checkout
 1. Select **Master Settings/Core Settings.**
 2. Click the **System** tab.
 3. Open the **Order** section.
-4. Uncheck the checkbox **Disable Ordering without Registration.**
+4. Clear the checkbox **Disable Ordering without Registration.**
 
   [![Guest Checkout](img/thumbs/Guest_Checkout_ed_scal.png)](img/Guest_Checkout_ed.png)
 
