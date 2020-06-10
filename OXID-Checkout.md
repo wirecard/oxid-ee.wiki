@@ -89,8 +89,8 @@ You can enable/disable these fields in the admin panel of your shop:
 2. Click the **Settings** tab.
 3. Open the **Order** section.
 4. Check/Clear one or both of the following checkboxes:
-  - Users have to Confirm General Terms and Conditions during Check-Out
-  - Users have to confirm terms and conditions for downloadable and intangible products during the check-out
+  - **Users have to Confirm General Terms and Conditions during Check-Out**
+  - **Users have to confirm terms and conditions for downloadable and intangible products during the check-out**
 
   [![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
 
