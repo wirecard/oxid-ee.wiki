@@ -1,6 +1,6 @@
 ## Configuring OXID Checkout Details
 
-By default, the final OXID checkout step displays the following information:
+By default, OXID displays the following information when finalizing the checkout process:
 
 1. Billing address
 2. Shipping address
@@ -34,20 +34,6 @@ By default, the final OXID checkout step displays the following information:
 
 > _Fields marked with (\*) are mandatory for a 3D Secure 2 payment process._
 
-You can change the cardinality (i.e. mandatory/optional) of the billing address fields in the admin panel of your shop:
-
-1. Select **Master Settings/Core Settings.**
-2. Click the **Settings** tab.
-3. Open the **Other Settings** section.
-4. **Mandatory fields in User Registration Form** list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxuser** to mark the respective billing address fields as mandatory, or to deselect them.
-  > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ </br>
-  > _Email Address is not included in this list since you cannot change the cardinality of this field._  
-
-  [![Billing Address Fields](img/thumbs/Billing_Address_Fields_ed_scal.png)](img/Billing_Address_Fields_ed.png)
-  
-5. Click **Save** to save the changes.  
-
-
 ### Shipping Address
 
 **Available fields:**</br>
@@ -67,18 +53,28 @@ You can change the cardinality (i.e. mandatory/optional) of the billing address 
 
 > _Fields marked with (\*) are mandatory for a 3D Secure 2 payment process._
 
-You can change the cardinality (i.e. mandatory/optional) of the shipping address fields in the admin panel of your shop:
+
+You can change the cardinality (i.e. mandatory/optional) of the billing / shipping address fields in the admin panel of your shop:
 
 1. Select **Master Settings/Core Settings.**
 2. Click the **Settings** tab.
 3. Open the **Other Settings** section.
-4. **Mandatory fields in User Registration Form** list: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark the respective shipping address fields as mandatory, or to deselect them.
-  > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ 
+4. **Mandatory fields in User Registration Form** list:
 
-  [![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
-  
-5. Click **Save** to save the changes.
+  - For billing address: Press and hold the Ctrl key while clicking on the field name codes starting with **oxuser** to mark the respective address fields as mandatory, or to deselect them.
 
+    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ </br>
+    > _Email Address is not included in this list since you cannot change the cardinality of this field._  
+
+      [![Billing Address Fields](img/thumbs/Billing_Address_Fields_ed_scal.png)](img/Billing_Address_Fields_ed.png)
+
+  - For shipping address: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark the respective address fields as mandatory, or to deselect them.
+
+    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._
+
+    [![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
+
+5. Click **Save** to save the changes.  
 
 ### General Terms and Conditions
 
@@ -97,7 +93,7 @@ You can enable/disable these fields in the admin panel of your shop:
   - Users have to confirm terms and conditions for downloadable and intangible products during the check-out
 
   [![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
-  
+
 5. Click **Save** to save the changes.
 
 
