@@ -13,8 +13,7 @@ This module follows the standard OXID rules. Before updating, we recommend creat
 
 3. When prompted to overwrite `wirecard/oxid-ee` files, type `y` to accept and proceed.
 
-4. In the admin panel of your shop, select **Extensions/Modules:**<br/>  
-   ![Module admin page](img/Updating_1.png)
+4. In the admin panel of your shop, select **Extensions/Modules:**<br/>![Module admin page](img/Updating_1.png)
 
 5. **Deactivate** the Wirecard OXID Module and **activate** it again:<br/>
    [![Module admin page](img/thumbs/Updating_2_700px_newlogo.jpg)](img/Updating_2_newlogo.jpg)
