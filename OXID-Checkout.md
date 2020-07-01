@@ -7,7 +7,7 @@ By default, OXID displays the following information when finalizing the checkout
 3. Selected [payment method](https://github.com/wirecard/oxid-ee/wiki#supported-payment-methods)
 4. Terms and Conditions
 5. Cart overview
-<br/>
+
 [![Checkout Page](img/thumbs/OXID_Checkout_ed_scal.png)](img/OXID_Checkout.png)
 
 
