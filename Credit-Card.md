@@ -3,10 +3,10 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 # Credit Card Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Credit Card.**</br>
+2. Scroll down to **Wirecard Credit Card.**<br/>
    ![Credit Card Configuration](img/Credit_Card_option.png)
 
-3. Click **Wirecard Credit Card** to open the Credit Card configuration page:</br>
+3. Click **Wirecard Credit Card** to open the Credit Card configuration page:<br/>
    [![Credit Card Configuration](img/thumbs/Credit_Card_Configuration_1_700px.png)](img/Credit_Card_Configuration_1.png)
 
 ## Purchase Price From/To
@@ -19,21 +19,19 @@ Depending on the order value, you might consider reducing payment risks and keep
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by module settings.
 
-The following six examples assist you in setting the limits according to the order value:
+The following six examples assist you in setting the limits according to the order value:<br/>
 [![3D Limits](img/thumbs/Credit_Card_3D_Secure_700px.png)](img/Credit_Card_3D_Secure.png)
 
 ### 3D Secure Only via 3D Secure MAID
 
-You can also require 3D Secure for all payments by entering only your **3D Secure MAID** and **3D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:
-
+You can also require 3D Secure for all payments by entering only your **3D Secure MAID** and **3D Secure Secret Key.** The **MAID** and **Secret Key** fields remain empty:<br/>
 ![Configuration for 3D Secure](img/Credit_Card_Configuration_2.png)
 
 In this case, the set limits are not considered, and all payments are processed with 3D Secure.
 
 ### Non 3D Secure Only via MAID
 
-You can also require Non 3D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3D Secure MAID** and **3D Secure Secret Key** fields remain empty:
-
+You can also require Non 3D Secure for all payments by entering only your **MAID** and **Secret Key.** The **3D Secure MAID** and **3D Secure Secret Key** fields remain empty:<br/>
 ![Configuration for Non 3D Secure](img/Credit_Card_Configuration_3.png)
 
 In this case, the set limits are not considered, and all payments are processed with Non 3D Secure.
@@ -131,10 +129,10 @@ Available options:
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transaction Details](img/Credit_Card_Post_Processing_options.png)
 
 Depending on your **Payment Action** settings, there are different post-processing operation workflows for Credit Card:

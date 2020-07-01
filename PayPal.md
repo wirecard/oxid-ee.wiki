@@ -3,10 +3,10 @@ PayPal is a global e-commerce business, processing internet payments and money t
 # PayPal Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard PayPal.**</br>
+2. Scroll down to **Wirecard PayPal.**<br/>
    ![List of payments](img/PayPal_option.png)
 
-3. Click **Wirecard PayPal** to open the PayPal configuration page:</br>
+3. Click **Wirecard PayPal** to open the PayPal configuration page:<br/>
    [![PayPal Configuration](img/thumbs/PayPal_Configuration_700px.png)](img/PayPal_Configuration.png)
 
 ## Purchase Price From/To
@@ -59,10 +59,10 @@ PayPal payment can be performed with two different payment actions:
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transaction Details](img/Paypal_Post_Processing_options.png)
 
 Depending on your **Payment Action** settings, there are different post-processing operation workflows for Paypal_Post_Processing_options:

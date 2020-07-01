@@ -4,10 +4,10 @@ With Payment On Invoice, payment is made on receipt of goods or services. An inv
 ## Payment On Invoice Configuration
 
 1. Select  **Shop Settings/Payment Methods.**  
-2. Scroll down to **Wirecard Payment On Invoice.**</br>
+2. Scroll down to **Wirecard Payment On Invoice.**<br/>
    ![edit](img/poi_option.png)
 
-3. Click **Wirecard Payment On Invoice** to open the Payment On Invoice configuration page:</br>
+3. Click **Wirecard Payment On Invoice** to open the Payment On Invoice configuration page:<br/>
 [![Payment on Invoice Configuration](img/thumbs/poi_config.png)](img/poi_config.png)
 
 ## Purchase Price From/To
@@ -50,10 +50,10 @@ In case the shop system is unable to match a payment transaction with an order, 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transaction Details](img/Poi_Pia_Post_Processing_options.png)
 
 Payment On Invoice supports the post-processing operation **Cancel.**

@@ -5,8 +5,7 @@ _Note: You receive different credentials for each payment method. Therefore, you
 
 ---
 
-Open the [payment-method-specific configuration page](Configuration):
-
+Open the [payment-method-specific configuration page](Configuration):<br/>
 ![Going Live](img/Going_Live.png)
 
 * Enter the **Wirecard Server Address (URL)** according to your Wirecard contract.

@@ -3,10 +3,10 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 # Guaranteed Invoice by Wirecard Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard Guaranteed Invoice by Wirecard.**</br>
+2. Scroll down to **Wirecard Guaranteed Invoice by Wirecard.**<br/>
    ![List of payments](img/Guaranteed-Invoice-by-Wirecard_option.png)
 
-3. Click **Wirecard Guaranteed Invoice by Wirecard** to open the Guaranteed Invoice by Wirecard configuration page:</br>
+3. Click **Wirecard Guaranteed Invoice by Wirecard** to open the Guaranteed Invoice by Wirecard configuration page:<br/>
    [![Wirecard Guaranteed Invoice by Wirecard Configuration](img/thumbs/Guaranteed-Invoice-by-Wirecard_Configuration_700px.png)](img/Guaranteed-Invoice-by-Wirecard_Configuration.png)
 
 ## Purchase Price From/To
@@ -39,17 +39,17 @@ If this feature is set to **Yes,** every time the payment process fails to compl
 
 ### Allowed Currencies
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it.<br/>
 Select the allowed currencies according to your Wirecard contract.
 
 ### Allowed Shipping Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system.<br/>
 Select the allowed shipping countries according to your Wirecard contract.
 
 ### Allowed Billing Countries
 
-During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.</br>
+During checkout, the consumer can choose Guaranteed Invoice by Wirecard only if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system.<br/>
 Select the allowed billing countries according to your Wirecard contract.
 
 ### Identical Billing/Shipping Address
@@ -66,10 +66,10 @@ Once the order is ready, the transaction can be **captured,** after which the pa
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transactiondetails](img/Guaranteed-Invoice-by-Wirecard_Post_Processing_options.png)
 
 After successful authorization, the following post-processing operations are possible:

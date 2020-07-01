@@ -5,10 +5,10 @@ _On this page SEPA Direct Debit always refers to SEPA Direct Debit Core._
 # SEPA Direct Debit Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard SEPA Direct Debit.**</br>
+2. Scroll down to **Wirecard SEPA Direct Debit.**<br/>
    ![List of payments](img/SEPA_Direct_Debit_option.png)
 
-3. Click **Wirecard SEPA Direct Debit** to open the SEPA Direct Debit configuration page:</br>
+3. Click **Wirecard SEPA Direct Debit** to open the SEPA Direct Debit configuration page:<br/>
    [![SEPA Direct Debit Configuration](img/thumbs/SEPA_Direct_Debit_Configuration_700px.png)](img/SEPA_Direct_Debit_Configuration.png)
 
 ## Creditor ID
@@ -76,10 +76,10 @@ SEPA Direct Debit payments require a notification from SEPA to be completed. The
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transaction Details](img/SEPA_Direct_Debit_Post_Processing_options.png)
 
 SEPA Direct Debit requires some time to confirm a transaction. _Transactions are only visible in the transaction table if they have been confirmed as successful._

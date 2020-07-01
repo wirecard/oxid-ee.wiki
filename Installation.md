@@ -16,7 +16,7 @@ Install the following PHP libraries/modules:
 - GD Library
 - mcrypt
 - mbstrings
-- XML 
+- XML
 - Intl
 
 ## Installing the Module
@@ -27,10 +27,10 @@ Install the following PHP libraries/modules:
 
    Composer has now added the module files to the _vendor_ folder as well as to _source/modules._ The Wirecard OXID Module is now installed, but disabled.
 
-3. In the admin panel of your shop, select **Extensions/Modules:**
+3. In the admin panel of your shop, select **Extensions/Modules:**<br/>
    ![Module admin page](img/Installation_1.png)
 
-4. **Activate** the module:
+4. **Activate** the module:<br/>
    [![Module activation](img/thumbs/Installation_2_700px_newlogo.jpg)](img/Installation_2_newlogo.jpg)
 
 5. The module is pre-configured with default test data, so you are ready to initiate your first test payment. However, we recommend adapting the configuration to your needs.

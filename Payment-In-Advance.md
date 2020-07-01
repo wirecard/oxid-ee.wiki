@@ -4,10 +4,10 @@ With Payment In Advance, the consumer places an order and pays after receiving t
 ## Payment In Advance Configuration
 
 1. Select  **Shop Settings/Payment Methods.**  
-2. Scroll down to **Wirecard Payment In Advance.**</br>
+2. Scroll down to **Wirecard Payment In Advance.**<br/>
    ![edit](img/pia_option.png)
 
-3. Click **Wirecard Payment In Advance** to open the Payment In Advance configuration page:</br>
+3. Click **Wirecard Payment In Advance** to open the Payment In Advance configuration page:<br/>
 [![Payment in Advance Configuration](img/thumbs/pia_config.png)](img/pia_config.png)
 
 ## Purchase Price From/To
@@ -50,10 +50,10 @@ In case the shop system is unable to match a payment transaction with an order, 
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 ![Wirecard Payment Gateway Transaction Details](img/Poi_Pia_Post_Processing_options.png)
 
 Payment In Advance supports the post-processing operation **Cancel.**

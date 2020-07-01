@@ -7,13 +7,13 @@ By default, OXID displays the following information when finalizing the checkout
 3. Selected [payment method](https://github.com/wirecard/oxid-ee/wiki#supported-payment-methods)
 4. Terms and Conditions
 5. Cart overview
-
+<br/>
 [![Checkout Page](img/thumbs/OXID_Checkout_ed_scal.png)](img/OXID_Checkout.png)
 
 
 ### Billing Address
 
-**Available fields:**</br>
+**Available fields:**<br/>
 - Email Address (\*)
 - Salutation
 - First Name (\*)
@@ -36,7 +36,7 @@ By default, OXID displays the following information when finalizing the checkout
 
 ### Shipping Address
 
-**Available fields:**</br>
+**Available fields:**<br/>
 - Salutation
 - First Name (\*)
 - Last Name (\*)
@@ -63,14 +63,14 @@ You can change the cardinality (i.e. mandatory/optional) of the billing / shippi
 
   - For billing address: Press and hold the Ctrl key while clicking on the field name codes starting with **oxuser** to mark the respective address fields as mandatory, or to deselect them.
 
-    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ </br>
-    > _Email Address is not included in this list since you cannot change the cardinality of this field._  
+    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ <br/>
+    > _Email Address is not included in this list since you cannot change the cardinality of this field._  <br/>
 
       [![Billing Address Fields](img/thumbs/Billing_Address_Fields_ed_scal.png)](img/Billing_Address_Fields_ed.png)
 
   - For shipping address: Press and hold the Ctrl key while clicking on the field name codes starting with **oxaddress** to mark the respective address fields as mandatory, or to deselect them.
 
-    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._
+    > _All fields mandatory for a 3D Secure 2 payment process (see above) are preselected by default._ <br/>
 
     [![Shipping Address Fields](img/thumbs/Shipping_Address_Fields_ed_scal.png)](img/Shipping_Address_Fields_ed.png)
 
@@ -90,7 +90,7 @@ You can enable/disable these fields in the admin panel of your shop:
 3. Open the **Order** section.
 4. Check/Clear one or both of the following checkboxes:
   - **Users have to Confirm General Terms and Conditions during Check-Out**
-  - **Users have to confirm terms and conditions for downloadable and intangible products during the check-out**
+  - **Users have to confirm terms and conditions for downloadable and intangible products during the check-out**<br/>
 
   [![Terms and Conditions](img/thumbs/Terms_and_Conditions_ed_scal.png)](img/Terms_and_Conditions_ed.png)
 
@@ -104,8 +104,7 @@ To allow consumers to place orders without an account, enable the guest checkout
 1. Select **Master Settings/Core Settings.**
 2. Click the **System** tab.
 3. Open the **Order** section.
-4. Clear the checkbox **Disable Ordering without Registration.**
-
+4. Clear the checkbox **Disable Ordering without Registration.**<br/>
   [![Guest Checkout](img/thumbs/Guest_Checkout_ed_scal.png)](img/Guest_Checkout_ed.png)
 
 5. Click **Save** to save the changes.

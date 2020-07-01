@@ -4,14 +4,14 @@ This module follows the standard OXID rules. Create a full backup of your shop e
 
 ## Uninstalling the Module
 
-1. Navigate to **Extensions/Modules** and click **Deactivate:**
+1. Navigate to **Extensions/Modules** and click **Deactivate:**<br/>
    [![Deactivate Module](img/thumbs/Uninstallation_1_700px_newlogo.jpg)](img/Uninstallation_1_newlogo.jpg)
 
 2. After deactivation, navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
 
 3. Remove the module via Composer: `composer remove wirecard/oxid-ee`
-   
-   This step completely disables the module. It may, however, still be listed under **Extensions/Modules.** 
+
+   This step completely disables the module. It may, however, still be listed under **Extensions/Modules.**
 
 4. To remove the module entirely, delete the module directory.
 

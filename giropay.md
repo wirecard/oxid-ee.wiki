@@ -3,10 +3,10 @@ giropay is a popular e-commerce payment method in Germany. Consumers can make on
 # giropay Configuration
 
 1. Select **Shop Settings/Payment Methods.**
-2. Scroll down to **Wirecard giropay.**</br>
+2. Scroll down to **Wirecard giropay.**<br/>
    ![List of payments](img/giropay_option.png)
 
-3. Click **Wirecard giropay** to open the giropay configuration page:</br>
+3. Click **Wirecard giropay** to open the giropay configuration page:<br/>
    [![giropay Configuration](img/thumbs/giropay_Configuration_700px.png)](img/giropay_Configuration.png)
 
 ## Purchase Price From/To

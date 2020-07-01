@@ -4,10 +4,10 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 # Alipay Cross-border Configuration
 
 1. Select  **Shop Settings/Payment Methods.**  
-2. Scroll down to **Wirecard Alipay Cross-border.**</br>
+2. Scroll down to **Wirecard Alipay Cross-border.**<br/>
    ![edit](img/alipay_option.png)
 
-3. Click **Wirecard Alipay Cross-border** to open the Alipay Cross-border configuration page:</br>
+3. Click **Wirecard Alipay Cross-border** to open the Alipay Cross-border configuration page:<br/>
 [![Payment in Advance Configuration](img/thumbs/alipay_config.png)](img/alipay_config.png)  
 
 ## Purchase Price From/To
@@ -48,10 +48,10 @@ Successful transactions (i.e. payments for orders) are captured/invoiced automat
 
 # Supported Post-Processing Operations
 
-To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:</br>
+To access post-processing operations, go to **Wirecard Transactions** to open the transaction table, which lists all successful transactions:<br/>
 [![Wirecard Payment Gateway Options](img/thumbs/Payment_Gateway_options_700px.png)](img/Payment_Gateway_options.png)
 
-Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:</br>
+Click a **Transaction ID** to open the transaction detail view. It shows all available post-processing operations, e.g.:<br/>
 [![Wirecard Payment Gateway Transaction Details](img/Sofort_Post_Processing_options.png)](img/Sofort_Post_Processing_options.png)
 
 Alipay Cross-border supports the post-processing operation **Refund.**  
