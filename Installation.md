@@ -19,6 +19,18 @@ Install the following PHP libraries/modules:
 - XML
 - Intl
 
+## Browser compatibility
+<b>Supported desktop browsers</b>
+* Chrome
+* Safari (MacOS)
+* Firefox
+* Edge
+
+<b>Supported mobile browsers</b>
+* Chrome
+* Safari
+
+
 ## Installing the Module
 
 1. Navigate to the root directory of the OXID shop, e.g. `cd /var/www/html/`.
